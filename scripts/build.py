@@ -588,7 +588,7 @@ HRDS_CITED = [
     ("PwC", "2026 Global AI Jobs Barometer", "2026", "pwc",
      "Wage and productivity premiums in AI-exposed roles."),
     ("Institute for the Future", "Ten-Year Forecast 2036: What We Choose Next", "2026", "iftf2036",
-     "Discernment as the decade's most essential skill. A foresight forecast, not empirical research."),
+     "Discernment as the decade's most essential skill. Foresight, not findings: a plausible 2036, not a measured 2026."),
     ("Institute for the Future", "Future Work Skills 2020", "2011", "iftf2011",
      "The ten skills forecast fifteen years ago, and what held up."),
     ("Institute for the Future for Dell Technologies", "The Future of Work: The Next Era of Human-Machine Partnerships", "2019", "dell2030",
