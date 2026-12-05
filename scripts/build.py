@@ -559,6 +559,7 @@ def contact_body():
 # ---------------------------------------------------------------- SPEAKING: HRDS 2026
 HRDS_SLIDES_PDF = "/speaking/hrds/Treadwell_HRD-Symposium-2026_The-Human-Advantage.pdf"
 HRDS_PACK_ZIP = "/speaking/hrds/Treadwell_HRDS-2026_Resource-Pack.zip"
+HRDS_BRIEF_PDF = "/speaking/hrds/Treadwell_The-Modular-Workforce_HR-Brief.pdf"
 HRDS_LINKS = {
     "coursera": "https://www.coursera.org/skills-reports/global",
     "pwc": "https://www.pwc.com/gx/en/services/ai/ai-jobs-barometer.html",
@@ -644,7 +645,7 @@ def hrds_source_row(pub, title, year, key, note):
 def speaking_hrds_body():
     slides_exists = os.path.exists(os.path.join(ROOT, HRDS_SLIDES_PDF.lstrip("/")))
     if slides_exists:
-        slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="{h}" download>Download the slides (PDF) {d}</a>'.format(h=HRDS_SLIDES_PDF, d=svg("download", 18, 2.5))
+        slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="{h}" download>Download the slides (PDF) {d}</a> <a class="tw-btn tw-btn--inverse tw-btn--lg" href="{b}" download>The HR brief (PDF)</a>'.format(h=HRDS_SLIDES_PDF, b=HRDS_BRIEF_PDF, d=svg("download", 18, 2.5))
         slides_card = """<article class="tw-card tw-card--hard" data-slides-card style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
         <span class="icon-chip-blue">{ic}</span>
         <div>
@@ -652,7 +653,15 @@ def speaking_hrds_body():
           <p style="margin:0 0 14px;color:#000;line-height:1.5;">The deck as presented, to revisit and share with your team. PDF.</p>
           <div class="btn-row" style="gap:10px;"><a class="tw-btn tw-btn--primary" href="{h}" download>Download the slides {d}</a><a class="tw-btn tw-btn--outline" href="{z}" download>Full pack (ZIP)</a></div>
         </div>
-      </article>""".format(ic=svg("download", 24), h=HRDS_SLIDES_PDF, z=HRDS_PACK_ZIP, d=svg("download", 16, 2.5))
+      </article>
+      <article class="tw-card tw-card--hard" data-slides-card style="background:var(--tw-blue);color:#fff;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
+        <span class="icon-chip-wash" style="background:rgba(255,255,255,.14);color:#fff;">{ib}</span>
+        <div>
+          <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;color:#fff;">The Modular Workforce</h3>
+          <p style="margin:0 0 14px;color:rgba(255,255,255,.88);line-height:1.5;">Redefining skills evolution in the age of AI. A four page HR brief that distills the talk: the four human capacities, the evidence, and a hire, develop and measure plan. PDF.</p>
+          <a class="tw-btn tw-btn--accent" href="{b}" download>Download the brief {d}</a>
+        </div>
+      </article>""".format(ic=svg("download", 24), ib=svg("eye", 24), h=HRDS_SLIDES_PDF, z=HRDS_PACK_ZIP, b=HRDS_BRIEF_PDF, d=svg("download", 16, 2.5))
     else:
         slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="{h}" download>Download the pack (ZIP) {d}</a>'.format(h=HRDS_PACK_ZIP, d=svg("download", 18, 2.5))
         slides_card = """<article class="tw-card tw-card--hard" data-slides-card style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
@@ -679,7 +688,7 @@ def speaking_hrds_body():
       <p class="lead" style="color:rgba(255,255,255,.82);max-width:56ch;margin-top:18px;">Thanks for being in the room. This page holds the slides and every report behind the talk, so you can check any claim and go deeper. Report links open the publisher&rsquo;s own copy.</p>
       <div class="btn-row" style="margin-top:30px;">
         {slides_btn}
-        <a class="tw-btn tw-btn--inverse tw-btn--lg" href="#speaker">About the speaker</a>
+        <a class="tw-btn tw-btn--ghost tw-btn--lg" href="{z}" download style="color:#fff;border-color:rgba(255,255,255,.5);">Everything as a ZIP</a>
       </div>
     </div>
   </div>
@@ -695,7 +704,7 @@ def speaking_hrds_body():
           <li><strong style="color:#000;">A simple hire, develop and measure plan</strong> for human capacity.</li>
         </ol>
       </div>
-      {slides_card}
+      <div style="display:grid;gap:18px;">{slides_card}</div>
     </div>
   </section>
 
@@ -735,6 +744,18 @@ def speaking_hrds_body():
     </div>
   </section>
 
+  <section style="background:var(--tw-neutral-50);padding:72px 28px 80px;">
+    <div class="wrap" style="max-width:1100px;">
+      {eb6}
+      <h2 class="h2-display" style="margin:10px 0 12px;">How Treadwell helps</h2>
+      <p style="margin:0 0 26px;color:var(--text-body);max-width:66ch;line-height:1.6;">Treadwell Agency is a human capability and workforce transformation firm. We solve for the human factor: we start from your outcomes, not the tools, and build the capacity of your people faster than technology adds complexity. That includes HR leadership discussions around job design for the hybrid workforce: which work stays human, which moves to machines, and how judgment keeps getting built.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;">
+        <a class="tw-card tw-card--interactive" href="/ai-readiness/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h1}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">AI Readiness</h3><p style="margin:0;color:var(--text-body);">From experimentation to operating model. The AI Readiness Canvas and See. Solve. Scale., as an advisory relationship, a focused engagement or an enterprise program.</p></a>
+        <a class="tw-card tw-card--interactive" href="/workshops/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h2}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">Workshops and training</h3><p style="margin:0;color:var(--text-body);">Live, human-first sessions for leadership teams and whole workforces: AI for Business Growth, Prompt School, and discernment-based hiring and review practice built from this brief.</p></a>
+        <a class="tw-card tw-card--interactive" href="{speak}" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h3}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">Job design for the hybrid workforce</h3><p style="margin:0;color:var(--text-body);">Facilitated HR leadership sessions and readiness briefings on which roles change, which entry-level work to protect, and how to measure decision quality. Start the conversation.</p></a>
+      </div>
+    </div>
+  </section>
   {newsletter}
   <style>
     @media (max-width: 820px) {{
@@ -750,8 +771,9 @@ def speaking_hrds_body():
   </style>
 </div>""".format(
         eb=eyebrow("Featured session &middot; Resource pack", "var(--tw-yellow)"),
-        eb2=eyebrow("Takeaways"), eb3=eyebrow("Sources"), eb4=eyebrow("Go deeper"), eb5=eyebrow("About the speaker"),
-        slides_btn=slides_btn, slides_card=slides_card,
+        eb2=eyebrow("Takeaways"), eb3=eyebrow("Sources"), eb4=eyebrow("Go deeper"), eb5=eyebrow("About the speaker"), eb6=eyebrow("Next step"),
+        h1=svg("target", 24), h2=svg("grad", 24), h3=svg("users", 24),
+        slides_btn=slides_btn, slides_card=slides_card, z=HRDS_PACK_ZIP,
         cited=cited, further=further, prep=prep, speak=speak_mailto, a=svg("arrow", 16, 2.5),
         newsletter=newsletter_band("treadwellagency.com/speaking/hrds", "organization", "Take it with you",
             "Think alongside us.",

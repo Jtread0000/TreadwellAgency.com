@@ -1,141 +1,184 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
-<title>The Modular Workforce: Redefining Skills in the Age of AI</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap">
+<title>The Modular Workforce: Redefining skills evolution in the age of AI</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800;9..40,900&display=swap">
 <style>
+/* v11, Branding. Concept: Modular Human Skills 2.0. Every page is built from rounded modules that tile edge to edge
+   (equal gutters, rows that fill the page), so there is no dead space and no box-in-box. Skills are drawn as a literal stack. */
 @page{size:Letter;margin:0}
-:root{--blue:#271DCC;--red:#FF220C;--yellow:#F4C500;--ink:#0A0A0A;--body:#2A2A33;--wash:#F7F7FA;--line:rgba(10,10,10,.14)}
+:root{
+  --blue:#271DCC;--red:#FF220C;--yellow:#EFE605;--ink:#000;--body:#26262C;--muted:#6E6E80;--wash:#F1F1F5;
+  --g-blue:linear-gradient(45deg,#3A2FE6 0%,#271DCC 55%,#1E17A6 100%);
+  --g-red:linear-gradient(45deg,#FF220C 0%,#B80F00 100%);
+  --g-char:linear-gradient(45deg,#23232B 0%,#0A0A0A 100%);
+  --g-yel:linear-gradient(45deg,#EFE605 0%,#F4C500 100%);
+  --gap:.14in;--r:14px;
+}
 *{box-sizing:border-box}
-html,body{margin:0;background:#fff;color:var(--ink);font-family:Archivo,Helvetica,Arial,sans-serif;font-size:10pt;line-height:1.42}
-.page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;padding:.5in .7in .85in}
+html,body{margin:0;background:#fff;color:var(--ink);font-family:"DM Sans",Helvetica,Arial,sans-serif;font-size:10.2pt;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;padding:.5in .6in .82in}
 .page:last-child{page-break-after:auto}
-.mono{font-family:"JetBrains Mono",Menlo,monospace;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:7.5pt}
-h1,h2,h3{font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:.98;margin:0}
-h2{font-size:19pt;margin:0 0 10px}
-h3{font-size:11.5pt;letter-spacing:-.01em;margin:0 0 4px}
 p{margin:0 0 8px;color:var(--body)}
-.foot{position:absolute;left:.7in;right:.7in;bottom:.42in;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:8px;font-size:7.5pt;color:var(--body)}
-.foot .mono{color:var(--blue);font-size:7pt}
-/* page 1 */
-.cover{background:var(--blue);color:#fff;padding:.7in .7in .8in}
-.cover .brand{display:flex;align-items:center;gap:10px}
-.cover h1{font-size:46pt;margin:.9in 0 .18in;max-width:6.4in}
-.cover .sub{font-size:17pt;font-weight:700;color:var(--yellow);text-transform:uppercase;letter-spacing:-.01em;line-height:1.05;margin:0 0 .5in}
-.cover p{color:rgba(255,255,255,.88);font-size:11.5pt;max-width:5.6in}
-.cover .meta{position:absolute;left:.7in;right:.7in;bottom:.55in;display:grid;grid-template-columns:1fr 1fr;gap:18px;font-size:9pt;color:rgba(255,255,255,.88);border-top:2px solid var(--yellow);padding-top:12px}
-.cover .meta b{display:block;color:#fff;font-size:10pt}
-.cover .foot{display:none}
-.band{background:var(--yellow);color:#000;padding:12px 16px;margin:8px 0 0}
-.band .big{font-size:12pt;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;line-height:1.05}
-.grid2{display:grid;grid-template-columns:1.15fr 1fr;gap:18px}
-.stair{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0 0}
-.step{border:2px solid var(--ink);padding:9px 10px 8px;min-height:1.2in;position:relative;background:#fff}
-.step .n{font-family:"JetBrains Mono",monospace;font-weight:700;color:var(--blue);font-size:8pt}
-.step h3{font-size:11pt;margin:4px 0 5px}
-.step p{font-size:8.6pt;margin:0 0 5px;line-height:1.35}
-.step .src{font-size:7pt;color:var(--body);font-family:"JetBrains Mono",monospace;letter-spacing:.02em}
-.step.new{background:var(--blue);color:#fff;border-color:var(--blue)}
-.step.new .n,.step.new .src,.step.new p{color:rgba(255,255,255,.9)}
-.step.new .tag{position:absolute;top:-9px;right:8px;background:var(--yellow);color:#000;font-size:6.5pt;padding:2px 6px;font-weight:900;letter-spacing:.1em}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0 8px}
-.stat{background:var(--wash);border-top:4px solid var(--red);padding:8px 10px}
-.stat .v{font-size:20pt;font-weight:900;letter-spacing:-.03em;line-height:1;color:var(--blue)}
-.stat p{font-size:8.5pt;margin:6px 0 0;line-height:1.35}
-.stat .src{font-size:6.8pt;font-family:"JetBrains Mono",monospace;letter-spacing:.04em;color:var(--body);display:block;margin-top:5px}
-.quote{border-left:5px solid var(--yellow);padding:4px 14px;margin:6px 0 12px;font-size:12pt;font-weight:700;line-height:1.3;letter-spacing:-.01em}
-.quote small{display:block;font-weight:500;font-size:8pt;color:var(--body);margin-top:5px;font-family:"JetBrains Mono",monospace;letter-spacing:.04em;text-transform:uppercase}
-.vuca{display:flex;gap:6px;margin:8px 0 10px}
-.vuca span{flex:1;border:2px solid var(--ink);padding:6px 4px;text-align:center;font-size:7.5pt;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
-.vuca span b{display:block;font-size:15pt;font-weight:900;letter-spacing:-.02em;line-height:1}
-.vuca span.r{background:var(--red);color:#fff;border-color:var(--red)}
-.moves{display:grid;grid-template-columns:1fr;gap:9px;margin:6px 0 8px}
-.move{display:grid;grid-template-columns:.5in 1fr;gap:10px;border:2px solid var(--ink);padding:9px 12px;background:#fff;box-shadow:5px 5px 0 var(--yellow)}
-.move .k{font-size:22pt;font-weight:900;color:var(--blue);line-height:1;letter-spacing:-.03em}
-.move h3{font-size:11.5pt}
-.move p{font-size:9pt;margin:0 0 2px}
-.move ul{margin:2px 0 0;padding-left:16px;font-size:8.6pt;color:var(--body)}
-.move li{margin:0 0 3px}
-.check{background:var(--wash);padding:9px 12px;margin:4px 0 8px}
-.check .mono{color:var(--blue);display:block;margin-bottom:6px}
-.check ul{margin:0;padding-left:16px;columns:2;column-gap:22px;font-size:8.6pt;color:var(--body)}
-.check li{margin:0 0 4px;break-inside:avoid}
-.srcs{font-size:6.9pt;line-height:1.3;color:var(--body);columns:2;column-gap:18px;margin:6px 0 0}
-.srcs div{break-inside:avoid;margin:0 0 2px}
-.cta{display:flex;gap:14px;align-items:center;background:var(--ink);color:#fff;padding:9px 14px;margin-top:2px}
-.cta .btn{background:var(--red);color:#fff;font-weight:900;text-transform:uppercase;font-size:8.5pt;padding:9px 12px;letter-spacing:.04em;white-space:nowrap}
-.cta p{color:rgba(255,255,255,.85);margin:0;font-size:9pt}
+p:last-child{margin-bottom:0}
+h1,h2,h3{margin:0;letter-spacing:-.02em}
+h3{font-size:12.5pt;font-weight:800;line-height:1.1;margin:0 0 6px;text-transform:uppercase}
+.src{display:block;font-size:7.6pt;color:var(--muted);line-height:1.3;margin-top:6px}
+.foot{position:absolute;left:.6in;right:.6in;bottom:.36in;display:flex;justify-content:space-between;font-size:7.8pt;color:var(--muted)}
+.foot b{color:var(--blue);font-weight:800;letter-spacing:.02em}
+
+/* the modular grid: 6 columns, page-filling rows */
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--gap);height:100%}
+.hd{grid-column:span 6;display:flex;align-items:baseline;gap:.14in;padding:4px 0 0}
+.hd .n{font-size:26pt;font-weight:900;color:var(--blue);letter-spacing:-.04em;line-height:.9}
+.hd h2{font-size:19pt;font-weight:900;text-transform:uppercase;line-height:1}
+.m{border-radius:var(--r);padding:.17in .2in;background:var(--wash);display:flex;flex-direction:column}
+.m.blue{background:var(--g-blue);color:#fff}.m.char{background:var(--g-char);color:#fff}.m.red{background:var(--g-red);color:#fff}.m.yel{background:var(--g-yel)}
+.m.blue p,.m.char p,.m.red p{color:rgba(255,255,255,.9)}
+.m.blue .src,.m.char .src,.m.red .src{color:rgba(255,255,255,.7)}
+.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}
+.big{font-size:10.8pt;line-height:1.4;color:var(--ink)}
+
+/* COVER */
+.cover{padding:0;background:#1E17A6;color:#fff}
+.cover img{position:absolute;left:-6%;top:-1.45in;width:112%;height:auto;display:block}
+.cover .wash{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,23,166,0) 0%,rgba(30,23,166,0) 60%,rgba(30,23,166,.45) 74%,rgba(30,23,166,.78) 88%,#1E17A6 97%)}
+.cover .brand{position:absolute;top:.55in;left:.6in;display:flex;align-items:center;gap:12px;font-weight:900;font-size:14pt;text-transform:uppercase;letter-spacing:-.01em}
+.cover .brand span{font-weight:400}
+.cover .title{position:absolute;left:.6in;right:.6in;bottom:.85in}
+.cover h1{font-size:52pt;font-weight:900;line-height:.92;letter-spacing:-.035em;text-transform:uppercase;margin:0 0 .16in}
+.cover .sub{font-size:17pt;font-weight:500;line-height:1.2}
+
+/* unbundled role */
+.unb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
+.unb span{border-radius:8px;padding:7px 9px;font-size:8.6pt;font-weight:700;background:#fff;color:var(--body)}
+.unb span.h{grid-column:span 2;background:var(--g-blue);color:#fff}
+
+/* VUCA-RR */
+.vuca{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:0 0 10px}
+.vuca>div{border-radius:8px;background:#fff;padding:8px 2px 6px;text-align:center;font-size:6.6pt;font-weight:700;text-transform:uppercase;color:var(--body)}
+.vuca>div b{display:block;font-size:17pt;font-weight:900;line-height:1;color:var(--blue);margin-bottom:2px}
+.vuca>div.r{background:var(--g-red);color:#fff}.vuca>div.r b{color:#fff}
+
+.quote{font-size:12.5pt;font-weight:800;line-height:1.24;letter-spacing:-.015em;color:#fff}
+
+/* the skill stack: modules stacked bottom-up */
+.stack{display:flex;flex-direction:column;gap:5px;flex:1;justify-content:flex-end}
+.stack>div{border-radius:10px;padding:6px 11px;display:grid;grid-template-columns:.32in 1fr;gap:6px;align-items:start}
+.stack .k{font-size:15pt;font-weight:900;letter-spacing:-.04em;line-height:1}
+.stack h3{font-size:11pt;margin:0 0 2px}
+.stack p{font-size:8.8pt;line-height:1.3;margin:0}
+.stack .src{font-size:6.8pt;margin-top:1px}
+.stack .l4{background:var(--g-char);color:#fff;margin-right:0}.stack .l4 .k{color:var(--yellow)}
+.stack .l3{background:var(--g-blue);color:#fff;margin-right:.18in}.stack .l3 .k{color:var(--yellow)}
+.stack .l2{background:#fff;margin-right:.36in}.stack .l2 .k{color:var(--blue)}
+.stack .l1{background:#fff;margin-right:.54in}.stack .l1 .k{color:var(--blue)}
+.stack .l3 p,.stack .l4 p{color:rgba(255,255,255,.9)}.stack .l3 .src,.stack .l4 .src{color:rgba(255,255,255,.7)}
+.tag{display:inline-block;background:var(--yellow);color:#000;font-size:6.6pt;font-weight:900;letter-spacing:.08em;padding:1px 7px;border-radius:999px;margin-left:6px;vertical-align:2px}
+
+.stat .v{font-size:38pt;font-weight:900;letter-spacing:-.04em;line-height:1;margin-bottom:auto;padding-bottom:10px}
+.stat p{font-size:9.8pt;line-height:1.38}
+.m.char.stat .v{color:var(--yellow)}
+
+.mv .k{font-size:46pt;font-weight:900;letter-spacing:-.05em;line-height:.9;color:var(--blue);margin-bottom:10px}
+.mv h3{font-size:13pt}
+.mv .how{margin-top:8px;font-size:10pt;color:var(--muted)}
+.mv p{font-size:10.6pt;line-height:1.42}
+
+.cta{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.cta .btn{background:var(--yellow);color:#000;font-weight:900;text-transform:uppercase;font-size:9pt;padding:10px 16px;letter-spacing:.03em;border-radius:999px;white-space:nowrap}
 .cta b{color:#fff}
+.srcs{font-size:7.2pt;line-height:1.35;color:var(--muted)}
 </style></head><body>
 
 <!-- PAGE 1: COVER -->
 <section class="page cover">
+  <img src="cover-v.png" alt="">
+  <div class="wash"></div>
   <div class="brand">
-    <svg width="34" height="34" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#fff"/><g transform="translate(44 39)" fill="#271DCC"><polygon points="0 0 0 20.18 103.77 0 0 0"/><polygon points="0 23.72 0 34.38 35.77 34.38 35.77 121.55 76.41 121.55 76.41 34.38 112.18 34.38 112.18 1.91 0 23.72"/></g></svg>
-    <span style="font-weight:900;font-size:13pt;letter-spacing:-.01em;text-transform:uppercase">Treadwell <span style="font-weight:500">Agency</span></span>
+    <svg width="38" height="38" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#fff"/><g transform="translate(44 39)" fill="#271DCC"><polygon points="0 0 0 20.18 103.77 0 0 0"/><polygon points="0 23.72 0 34.38 35.77 34.38 35.77 121.55 76.41 121.55 76.41 34.38 112.18 34.38 112.18 1.91 0 23.72"/></g></svg>
+    Treadwell&nbsp;<span>Agency</span>
   </div>
-  <div class="mono" style="color:var(--yellow);margin-top:1.2in">HR Brief &middot; Takeaway from the featured session</div>
-  <h1>The Modular Workforce</h1>
-  <div class="sub">Redefining Skills in the Age of AI</div>
-  <p>AI now drafts the memo, screens the r&eacute;sum&eacute; and summarizes the meeting. The work did not disappear. It came apart into modules, and the routine ones moved to machines. What is left for people is a short list of capacities that grow more valuable as machines do more, and the newest of them is discernment: deciding who to trust and what to act on.</p>
-  <p>This brief distills the research behind the talk into one frame and three moves HR can make this quarter.</p>
-  <div class="meta">
-    <div><b>Jeremy Treadwell</b>Founder, Treadwell Agency &middot; Lecturer of Management, Bowie State University College of Business &middot; Certified foresight practitioner, Institute for the Future</div>
-    <div><b>2026 BSU Human Resource Development Symposium</b>Saturday, December 5, 2026 &middot; Slides and full report pack at treadwellagency.com/speaking/hrds</div>
+  <div class="title">
+    <h1>The Modular<br>Workforce</h1>
+    <div class="sub">Redefining skills evolution in the age of AI.</div>
   </div>
+  <div style="position:absolute;left:.6in;right:.6in;bottom:.4in;font-size:8.5pt;color:rgba(255,255,255,.8)">Jeremy Treadwell &middot; 2026 BSU Human Resource Development Symposium &middot; December 5, 2026</div>
 </section>
 
-<!-- PAGE 2: THE FRAME -->
+<!-- PAGE 2 -->
 <section class="page">
-  <div class="mono" style="color:var(--blue)">01 &middot; The frame</div>
-  <h2>Work is now modular. So are skills.</h2>
-  <div class="grid2">
-    <div>
-      <p>A role used to be one bundle: the tasks, the judgment about the tasks, and the years it took to earn that judgment. AI has unbundled it. Drafting, searching, summarizing and first-pass analysis are now modules a machine supplies in seconds. The modules that stay human decide whether that output should be trusted, used or thrown out.</p>
-      <p>The condition this creates has a name. VUCA described the last thirty years: volatility, uncertainty, complexity, ambiguity. Akkaya and Ahmed add two letters for the AI era. <strong>Rapidity:</strong> answers arrive faster than our habits for checking them. <strong>Radicality:</strong> change that breaks the old model rather than improving it.</p>
-    </div>
-    <div>
-      <div class="vuca"><span><b>V</b>Volatility</span><span><b>U</b>Uncertainty</span><span><b>C</b>Complexity</span><span><b>A</b>Ambiguity</span><span class="r"><b>R</b>Rapidity</span><span class="r"><b>R</b>Radicality</span></div>
-      <div class="quote">&ldquo;Recognizing that AI output is not as trustworthy as it sounds, and knowing how to check it, is now a core skill.&rdquo;<small>Dr. Josh Pasek, University of Michigan, in Coursera and Udemy, Global Skills Report 2026</small></div>
-      <p style="font-size:9.4pt">Foresight is not prediction. It is the practiced discipline of noticing signals, making sense of them, and choosing before the future is obvious. Organizations that stay steady in VUCA-RR are not guessing better. They have built the capacity to read change early.</p>
-    </div>
+ <div class="grid" style="grid-template-rows:auto auto auto auto 1fr">
+  <div class="hd"><span class="n">01</span><h2>Look at people differently</h2></div>
+  <div class="m s4">
+    <p class="big">HR has always read people through the role: the tasks, the judgment about the tasks, and the years it took to earn that judgment, all in one bundle. AI has unbundled it. Drafting, searching, summarizing and first-pass analysis are now modules a machine supplies in seconds. What stays human is the part that decides whether that output should be trusted, used or thrown out. That is the skill to see in people now, and the one to build.</p>
+  </div>
+  <div class="m s2 blue">
+    <div class="quote">&ldquo;Recognizing that AI output is not as trustworthy as it sounds, and knowing how to check it, is now a core skill.&rdquo;</div>
+    <span class="src" style="margin-top:auto;padding-top:8px">Dr. Josh Pasek, University of Michigan, in Coursera and Udemy, Global Skills Report 2026</span>
+  </div>
+  <div class="m s3">
+    <div class="vuca"><div><b>V</b>Volatility</div><div><b>U</b>Uncertain</div><div><b>C</b>Complex</div><div><b>A</b>Ambiguity</div><div class="r"><b>R</b>Rapidity</div><div class="r"><b>R</b>Radicality</div></div>
+    <p style="font-size:9.4pt">The condition this creates has a name. VUCA described the last thirty years: volatility, uncertainty, complexity, ambiguity. Akkaya and Ahmed add two letters for the AI era. <strong>Rapidity:</strong> answers arrive faster than our habits for checking them. <strong>Radicality:</strong> change that breaks the old model rather than improving it.</p>
+  </div>
+  <div class="m s3">
+    <p style="font-size:9.8pt">Foresight is not prediction. It is the practiced discipline of noticing signals, making sense of them, and choosing before the future is obvious. Organizations that stay steady in VUCA-RR are not guessing better. They have built the capacity to read change early.</p>
+    <div class="unb"><span>Drafting</span><span>Searching</span><span>Summarizing</span><span>First-pass analysis</span><span class="h">Trust it, use it or throw it out: the human module</span></div>
   </div>
 
-  <div class="mono" style="color:var(--blue);margin-top:10px">02 &middot; The four human modules</div>
-  <h2 style="font-size:16pt">From sensing to discernment</h2>
-  <p style="font-size:9.6pt">Fifteen years of future-of-work research names the same progression. Each step is a human capacity the reports named as machines took over the step below it.</p>
-  <div class="stair">
-    <div class="step"><div class="n">01</div><h3>Sensing</h3><p>Noticing the signal before it is a trend.</p><div class="src">Foresight practice: signal scanning (IFTF)</div></div>
-    <div class="step"><div class="n">02</div><h3>Sensemaking</h3><p>Working out what the signal means.</p><div class="src">IFTF, Future Work Skills 2020 (2011)</div></div>
-    <div class="step"><div class="n">03</div><h3>Judgment</h3><p>Deciding what a machine should and should not do.</p><div class="src">IFTF for Dell (2019); National Academies (2025)</div></div>
-    <div class="step new"><span class="tag">NEWEST</span><div class="n">04</div><h3>Discernment</h3><p>Deciding who to trust and what to act on.</p><div class="src">IFTF Ten-Year Forecast 2036 (2026)</div></div>
+  <div class="hd" style="padding-top:8px"><span class="n">02</span><h2>The skills that keep the human advantage</h2></div>
+  <div class="m s4">
+    <p style="font-size:9.2pt;margin-bottom:6px">Fifteen years of future-of-work research names the same progression. Each step is a human capacity the reports named as machines took over the step below it. Read your people against these four, not against the task list.</p>
+    <div class="stack">
+      <div class="l4"><span class="k">04</span><div><h3>Discernment<span class="tag">NEWEST</span></h3><p>Deciding who to trust and what to act on.</p><span class="src">IFTF Ten-Year Forecast 2036 (2026)</span></div></div>
+      <div class="l3"><span class="k">03</span><div><h3>Judgment</h3><p>Deciding what a machine should and should not do.</p><span class="src">IFTF for Dell (2019); National Academies (2025)</span></div></div>
+      <div class="l2"><span class="k">02</span><div><h3>Sensemaking</h3><p>Working out what the signal means.</p><span class="src">IFTF, Future Work Skills 2020 (2011)</span></div></div>
+      <div class="l1"><span class="k">01</span><div><h3>Sensing</h3><p>Noticing the signal before it is a trend.</p><span class="src">Foresight practice: signal scanning (IFTF)</span></div></div>
+    </div>
   </div>
-  <div class="band"><div class="mono" style="font-size:7pt;margin-bottom:4px">Defining discernment</div><div class="big">&ldquo;The ability to decide who to trust and what to act on when you can&rsquo;t rely on evidence alone.&rdquo;</div><p style="color:#000;margin:6px 0 0;font-size:9pt">Institute for the Future, Ten-Year Forecast 2036 (McGonigal, 2026). IFTF calls it &ldquo;a practiced way of making good judgments.&rdquo; Practiced is the HR word: it can be developed. Cite it as a forecast, not as research.</p></div>
-  <div class="foot"><span class="mono">The Modular Workforce &middot; Treadwell Agency</span><span>treadwellagency.com/speaking/hrds &middot; Page 2 of 3</span></div>
+  <div class="m s2 yel">
+    <div style="font-size:8pt;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px">Defining discernment</div>
+    <div style="font-size:13.5pt;font-weight:900;line-height:1.12;letter-spacing:-.02em">&ldquo;The ability to decide who to trust and what to act on when you can&rsquo;t rely on evidence alone.&rdquo;</div>
+    <p style="color:#000;margin-top:auto;padding-top:10px;font-size:8.8pt;line-height:1.38">Institute for the Future, Ten-Year Forecast 2036 (McGonigal, 2026). IFTF calls it &ldquo;a practiced way of making good judgments.&rdquo; Practiced is the HR word: it can be developed. Cite it as a forecast, not as research.</p>
+  </div>
+ </div>
+ <div class="foot"><b>THE MODULAR WORKFORCE &middot; TREADWELL AGENCY</b><span>Page 2 of 4</span></div>
 </section>
 
-<!-- PAGE 3: THE EVIDENCE + THE PLAN -->
+<!-- PAGE 3 -->
 <section class="page">
-  <div class="mono" style="color:var(--blue)">03 &middot; The evidence</div>
-  <h2 style="font-size:16pt">The market is already moving</h2>
-  <div class="stats">
-    <div class="stat"><div class="v">#1</div><p>Critical thinking and judgment is the top trending human skill theme. Enrollments up 107% year over year.</p><span class="src">Coursera + Udemy, Global Skills Report 2026</span></div>
-    <div class="stat"><div class="v">7x</div><p>The most AI-exposed US entry-level jobs are 7x more likely to require traditionally senior skills.</p><span class="src">PwC, 2026 Global AI Jobs Barometer</span></div>
-    <div class="stat"><div class="v">+35%</div><p>Openings for these &ldquo;seniorised&rdquo; entry-level roles since 2019, while other entry-level roles shrank 10%.</p><span class="src">PwC, 2026 Global AI Jobs Barometer (US data)</span></div>
-  </div>
-  <div class="grid2" style="gap:22px;grid-template-columns:1fr 1fr">
-    <p style="font-size:9pt"><strong>The HR problem in one line: experts offload, new hires outsource.</strong> An expert hands AI work they already know how to judge. A new hire hands AI work they have never learned to judge. The National Academies (2025) put it plainly: AI is unhelpful or potentially dangerous when used by novice workers for high-stakes tasks, because expert judgment is built through supervised learning.</p>
-    <p style="font-size:9pt">Entry-level jobs now ask for senior judgment while AI absorbs the routine work where judgment used to be learned. A modular workforce has to decide, on purpose, which modules stay human so that judgment keeps getting built. The tool is not the skill.</p>
-  </div>
+ <div class="grid" style="grid-template-rows:auto 1.15fr 1fr auto 1.25fr">
+  <div class="hd"><span class="n">03</span><h2>The market is already moving</h2></div>
+  <div class="m s2 blue stat"><div class="v">#1</div><p>Critical thinking and judgment is the top trending human skill theme. Enrollments up 107% year over year.</p><span class="src">Coursera + Udemy, Global Skills Report 2026</span></div>
+  <div class="m s2 char stat"><div class="v">7x</div><p>The most AI-exposed US entry-level jobs are 7x more likely to require traditionally senior skills.</p><span class="src">PwC, 2026 Global AI Jobs Barometer</span></div>
+  <div class="m s2 red stat"><div class="v">+35%</div><p>Openings for these &ldquo;seniorised&rdquo; entry-level roles since 2019, while other entry-level roles shrank 10%.</p><span class="src">PwC, 2026 Global AI Jobs Barometer (US data)</span></div>
+  <div class="m s2 yel" style="justify-content:center"><div style="font-size:21pt;font-weight:900;line-height:1.02;letter-spacing:-.025em">Experts offload. New hires outsource.</div></div>
+  <div class="m s4" style="justify-content:center"><p style="font-size:10pt">An expert hands AI work they already know how to judge. A new hire hands AI work they have never learned to judge. The National Academies (2025) put it plainly: AI is unhelpful or potentially dangerous when used by novice workers for high-stakes tasks, because expert judgment is built through supervised learning. Entry-level jobs now ask for senior judgment while AI absorbs the routine work where judgment used to be learned. A hybrid workforce has to decide, on purpose, which work stays human so that judgment keeps getting built. <strong>The tool is not the skill.</strong></p></div>
 
-  <div class="mono" style="color:var(--blue);margin-top:8px">04 &middot; The plan</div>
-  <h2 style="font-size:16pt">Build the human advantage on purpose</h2>
-  <div class="moves">
-    <div class="move"><div class="k">01</div><div><h3>Hire for discernment</h3><p>Ask candidates to find the flaw in an AI answer, not just produce one.</p><ul><li>Put a plausible, wrong AI output in the interview and watch what they check first.</li><li>Score the questions they ask of the output, not the polish of their own.</li></ul></div></div>
-    <div class="move"><div class="k">02</div><div><h3>Develop by protecting the right work</h3><p>Protect the entry-level work that builds judgment. Pair new hires with people who check, not just people who ship.</p><ul><li>Name the tasks in each role that teach pattern recognition, and keep them human for the first years.</li><li>Make review a taught skill: who checked it, what they caught, what they let through.</li></ul></div></div>
-    <div class="move"><div class="k">03</div><div><h3>Measure decision quality</h3><p>Track decision quality and catches, not only speed and output.</p><ul><li>Count errors caught before they shipped as a performance signal, at every level.</li><li>Review a sample of AI-assisted decisions each quarter for what was trusted and why.</li></ul></div></div>
+  <div class="hd" style="padding-top:8px"><span class="n">04</span><h2>Build the human advantage on purpose</h2></div>
+  <div class="m s2 mv"><div class="k">01</div><h3>Hire for discernment</h3><p>Ask candidates to find the flaw in an AI answer, not just produce one.</p><p class="how">Put a plausible, wrong AI output in the interview and score what they check first, not the polish of their own answer.</p></div>
+  <div class="m s2 mv"><div class="k">02</div><h3>Develop by protecting the right work</h3><p>Protect the entry-level work that builds judgment. Pair new hires with people who check, not just people who ship.</p><p class="how">Name the tasks in each role that teach pattern recognition and keep them human in the early years. Make review a taught skill.</p></div>
+  <div class="m s2 mv"><div class="k">03</div><h3>Measure decision quality</h3><p>Track decision quality and catches, not only speed and output.</p><p class="how">Count catches before they ship as a performance signal, and review a sample of AI-assisted decisions each quarter for what was trusted and why.</p></div>
+ </div>
+ <div class="foot"><b>THE MODULAR WORKFORCE &middot; TREADWELL AGENCY</b><span>Page 3 of 4</span></div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page">
+ <div class="grid" style="grid-template-rows:auto 1.2fr .75fr auto 1.25fr auto">
+  <div class="hd"><span class="n">05</span><h2>What a hybrid workforce asks of the whole organization</h2></div>
+  <div class="m s2"><h3 style="color:var(--blue)">Management</h3><p>Managers now supervise two kinds of work: what people did, and what people accepted from a machine. Checking becomes a managed skill with its own standards.</p></div>
+  <div class="m s2"><h3 style="color:var(--blue)">Leadership</h3><p>Leaders set the trust policy: which decisions AI may make, which it may draft, which stay human. Discernment at the top is what makes it teachable below.</p></div>
+  <div class="m s2"><h3 style="color:var(--blue)">Organizational design</h3><p>Career ladders were built on routine work that no longer exists. Redesign entry roles so judgment is still learned somewhere, or the senior bench empties in a decade.</p></div>
+  <div class="m s6 blue" style="justify-content:center"><div style="font-size:23pt;font-weight:900;line-height:1.05;letter-spacing:-.025em">Technology enables change.<br><span style="color:var(--yellow)">People determine whether change succeeds.</span></div></div>
+
+  <div class="hd" style="padding-top:8px"><span class="n">06</span><h2>How Treadwell helps</h2></div>
+  <div class="m s2"><h3>AI Readiness</h3><p>From experimentation to operating model. The AI Readiness Canvas and See. Solve. Scale. method, delivered as an advisory relationship, a focused engagement or an enterprise program.</p></div>
+  <div class="m s2"><h3>Workshops and training</h3><p>Live, human-first sessions for leadership teams and whole workforces: AI for Business Growth, Prompt School, and discernment-based hiring and review practice built from this brief.</p></div>
+  <div class="m s2"><h3>Workforce readiness briefings</h3><p>Readiness assessments and executive briefings grounded in foresight and current research, for an organization, an industry group or a public agency planning its workforce.</p></div>
+  <div class="s6">
+    <div class="m char cta"><span class="btn">Slides + report pack</span><p style="margin:0;font-size:9.4pt">Treadwell Agency is a human capability and workforce transformation firm. We solve for the human factor: we start from your outcomes, not the tools, and build the capacity of your people faster than technology adds complexity. This brief draws on Jeremy Treadwell&rsquo;s doctoral research at Virginia Tech on hybrid human and AI workforces. Full deck and every report cited: <b>treadwellagency.com/speaking/hrds</b>. To bring this session or a workshop to your organization: <b>hello@treadwellagency.com</b></p></div>
+    <p class="srcs" style="margin-top:8px"><strong>Sources:</strong> Akkaya and Ahmed (2022), VUCA-RR Toward Industry 5.0, Emerald &middot; Coursera and Udemy (2026), Global Skills Report 2026 &middot; PwC (2026), 2026 Global AI Jobs Barometer &middot; Institute for the Future (2026), Ten-Year Forecast 2036 &middot; Davies, Fidler and Gorbis (2011), Future Work Skills 2020, IFTF &middot; IFTF for Dell Technologies (2019), The Future of Work &middot; National Academies (2025), Artificial Intelligence and the Future of Work. Full citations and publisher links at treadwellagency.com/speaking/hrds.</p>
   </div>
-  <div class="check"><span class="mono">Monday checklist</span><ul><li>Which three tasks in our entry-level roles build judgment? Are they still human?</li><li>Does any interview ask a candidate to check an AI answer?</li><li>Who reviews AI-assisted work, and is that work visible and rewarded?</li><li>What would we measure if we valued catches as much as output?</li></ul></div>
-  <div class="cta"><span class="btn">Slides + report pack</span><p><b>treadwellagency.com/speaking/hrds</b> holds the full deck and every report cited, each linked to the publisher. To bring this session or a workshop to your organization: <b>hello@treadwellagency.com</b></p></div>
-  <p class="srcs" style="columns:1;font-size:6.8pt;margin:6px 0 0"><strong>Sources:</strong> Akkaya and Ahmed (2022), VUCA-RR Toward Industry 5.0, Emerald &middot; Coursera and Udemy (2026), Global Skills Report 2026 &middot; PwC (2026), 2026 Global AI Jobs Barometer &middot; Institute for the Future (2026), Ten-Year Forecast 2036 &middot; Davies, Fidler and Gorbis (2011), Future Work Skills 2020, IFTF &middot; IFTF for Dell Technologies (2019), The Future of Work &middot; National Academies (2025), Artificial Intelligence and the Future of Work. Full citations and publisher links at treadwellagency.com/speaking/hrds.</p>
-  <div class="foot"><span class="mono">The Modular Workforce &middot; Treadwell Agency</span><span>&copy; 2026 Treadwell Agency LLC &middot; Page 3 of 3</span></div>
+ </div>
+ <div class="foot"><b>THE MODULAR WORKFORCE &middot; TREADWELL AGENCY</b><span>&copy; 2026 Treadwell Agency LLC &middot; Page 4 of 4</span></div>
 </section>
 </body></html>

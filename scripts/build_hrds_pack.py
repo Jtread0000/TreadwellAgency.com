@@ -9,6 +9,7 @@ import build as B
 OUT_DIR = os.path.join(B.ROOT, "speaking", "hrds")
 ZIP = os.path.join(OUT_DIR, "Treadwell_HRDS-2026_Resource-Pack.zip")
 SLIDES = os.path.join(B.ROOT, B.HRDS_SLIDES_PDF.lstrip("/"))
+BRIEF = os.path.join(B.ROOT, B.HRDS_BRIEF_PDF.lstrip("/"))
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 TMP = os.environ.get("TMPDIR", "/tmp")
 
@@ -58,13 +59,15 @@ Jeremy Treadwell, Treadwell Agency
 
 Contents
 - Treadwell_HRDS-2026_Report-Pack.pdf: every report cited, with publisher links
-%s
+%s%s
 Live page: https://treadwellagency.com/speaking/hrds
 Newsletter (optional): same page, bottom of it.
-""" % ("- " + os.path.basename(SLIDES) + ": the slides as presented\n" if os.path.exists(SLIDES) else "- Slides: posted on the live page after the session\n")
+""" % ("- " + os.path.basename(SLIDES) + ": the slides as presented\n" if os.path.exists(SLIDES) else "- Slides: posted on the live page after the session\n",
+       "- " + os.path.basename(BRIEF) + ": The Modular Workforce, the four page HR brief\n" if os.path.exists(BRIEF) else "")
 
 with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED) as z:
     z.write(pdf, "Treadwell_HRDS-2026_Report-Pack.pdf")
     z.writestr("README.txt", readme)
     if os.path.exists(SLIDES): z.write(SLIDES, os.path.basename(SLIDES))
-print("wrote", ZIP, os.path.getsize(ZIP), "bytes; slides included:", os.path.exists(SLIDES))
+    if os.path.exists(BRIEF): z.write(BRIEF, os.path.basename(BRIEF))
+print("wrote", ZIP, os.path.getsize(ZIP), "bytes; slides:", os.path.exists(SLIDES), "brief:", os.path.exists(BRIEF))
