@@ -560,13 +560,13 @@ def contact_body():
 HRDS_SLIDES_PDF = "/speaking/hrds/Treadwell_HRD-Symposium-2026_The-Human-Advantage.pdf"
 HRDS_LINKS = {
     "coursera": "https://www.coursera.org/skills-reports/global",
-    "pwc": "https://www.pwc.com/gx/en/issues/artificial-intelligence/ai-jobs-barometer.html",
-    "iftf2036": "https://www.iftf.org/ten-year-forecast-2036/",
+    "pwc": "https://www.pwc.com/gx/en/services/ai/ai-jobs-barometer.html",
+    "iftf2036": "https://www.iftf.org/ten-year-forecast-2036/#discernment",
     "iftf2011": "https://www.iftf.org/projects/future-work-skills-2020/",
-    "dell2030": "https://www.delltechnologies.com/asset/en-us/solutions/business-solutions/industry-market/realizing-2030-future-of-work.pdf",
-    "nasem": "https://nap.nationalacademies.org/catalog/27644",
-    "emerald": "https://www.emerald.com/insight/publication/doi/10.1108/9781802624892",
-    "techcrunch": "https://techcrunch.com/2026/01/05/lego-smart-brick-ces/",
+    "dell2030": "https://www.iftf.org/projects/future-of-work-next-era-of-human-machine-partnerships/",
+    "nasem": "https://www.nationalacademies.org/publications/27644",
+    "emerald": "https://doi.org/10.1108/978-1-80262-325-320220001",
+    "techcrunch": "https://techcrunch.com/2026/01/05/lego-smart-bricks-introduce-a-new-way-to-build-and-they-dont-require-screens/",
     "wef2025": "https://www3.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf",
     "wef2026": "https://www.weforum.org/publications/four-futures-for-jobs-in-the-new-economy-ai-and-talent-in-2030/",
     "deloitte": "https://www.deloitte.com/content/dam/insights/articles/2025/glob187692_global-human-capital-trends/DI_2025-Global-Human-Capital-Trends.pdf",
@@ -576,8 +576,8 @@ HRDS_LINKS = {
     "nesta": "https://media.nesta.org.uk/documents/the_future_of_skills_employment_in_2030_0.pdf",
     "pew": "https://www.pewresearch.org/wp-content/uploads/sites/9/2017/05/PI_2017.05.03_Future-of-Job-Skills_FINAL.pdf",
     "gdi": "https://gdi.ch/en/web/content/6889?unique=59dfbc29469a12bd12b8930bdf5ec34360aeaea3&download=true",
-    "rashidi": "https://www.hks.harvard.edu/centers/mrcbg/publications/awp/awp276",
-    "elon2026": "https://imaginingthedigitalfuture.org/wp-content/uploads/2026/03/ITDF-Human-Resilience-full-report-3.20.26.pdf",
+    "rashidi": "https://www.hks.harvard.edu/centers/mrcbg/publications/future-work-age-automation-augmentation-and-agentic-ai",
+    "elon2026": "https://imaginingthedigitalfuture.org/reports-and-publications/human-resilience-in-the-age-of-ai/",
 }
 
 HRDS_CITED = [
@@ -585,17 +585,17 @@ HRDS_CITED = [
      "Source of the Dr. Josh Pasek quote and the enrollment figures."),
     ("PwC", "2026 Global AI Jobs Barometer", "2026", "pwc",
      "Wage and productivity premiums in AI-exposed roles."),
-    ("Institute for the Future", "Ten-Year Forecast 2036: Flash Forecasts", "2026", "iftf2036",
+    ("Institute for the Future", "Ten-Year Forecast 2036: What We Choose Next", "2026", "iftf2036",
      "Discernment as the decade's most essential skill. A foresight forecast, not empirical research."),
     ("Institute for the Future", "Future Work Skills 2020", "2011", "iftf2011",
      "The ten skills forecast fifteen years ago, and what held up."),
-    ("Institute for the Future for Dell Technologies", "Realizing 2030: The Future of Work", "2019", "dell2030",
+    ("Institute for the Future for Dell Technologies", "The Future of Work: The Next Era of Human-Machine Partnerships", "2019", "dell2030",
      "Human and machine partnerships in the next era of work."),
     ("National Academies of Sciences, Engineering, and Medicine", "Artificial Intelligence and the Future of Work", "2025", "nasem",
      "What the evidence does and does not yet say about AI and jobs."),
     ("Akkaya, B. and Ahmed, J.", "VUCA-RR Toward Industry 5.0, chapter 1 in Agile Management and VUCA-RR (Emerald)", "2022", "emerald",
      "The VUCA-RR frame: rapidity and radicality added to volatility, uncertainty, complexity and ambiguity."),
-    ("TechCrunch", "LEGO SMART Brick at CES 2026", "Jan 5, 2026", "techcrunch",
+    ("TechCrunch", "Lego Smart Bricks introduce a new way to build, and they don&rsquo;t require screens", "Jan 5, 2026", "techcrunch",
      "The brick that knows where it is: the opening image of the talk."),
 ]
 
@@ -623,7 +623,7 @@ HRDS_FURTHER = [
 HRDS_PREP = [
     ("Rashidi, S., Harvard Kennedy School", "Future of Work in the Age of Automation, Augmentation, and Agentic AI (M-RCBG Associate Working Paper 276, 2026)", "rashidi",
      "Why some entry-level tasks should stay human: they build the judgment senior roles need later."),
-    ("Anderson, J. and Rainie, L., Elon University", "Building a Human Resilience Infrastructure for the AI Age (2026)", "elon2026",
+    ("Anderson, J. and Rainie, L., Elon University", "Building a Human Resilience Infrastructure for the Age of AI (2026)", "elon2026",
      "Expert canvass on metacognition, discernment and epistemic vigilance."),
 ]
 
