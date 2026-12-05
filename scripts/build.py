@@ -183,7 +183,7 @@ def page(active, title, description, body, path_for_canonical):
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..1000;1,9..40,300..1000&family=JetBrains+Mono:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
@@ -311,7 +311,7 @@ def home_body():
         <div>
           {eb}
           <h3 style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em;line-height:1.02;margin:14px 0 12px;">Prompt School</h3>
-          <p style="margin:0 0 22px;color:rgba(10,10,10,.78);line-height:1.55;max-width:52ch;">A hands-on, three-hour workshop in two levels. 1.0 teaches your people to brief an AI so it does what they mean. 2.0 has them build a real workflow and leave with an agent they made. On site or online, for schools, small businesses, and teams. Next public session: Bowie State University, Nov 10.ble roadmap.</p>
+          <p style="margin:0 0 22px;color:rgba(10,10,10,.78);line-height:1.55;max-width:52ch;">A hands-on, three-hour workshop in two levels. 1.0 teaches your people to brief an AI so it does what they mean. 2.0 has them build a real workflow and leave with an agent they made. On site or online, for schools, small businesses, and teams. Next public session: Bowie State University, new date coming.</p>
           <a class="tw-btn tw-btn--primary" href="https://joinpromptschool.com">See Prompt School</a>
         </div>
         <div style="display:grid;gap:12px;">
@@ -398,9 +398,9 @@ def individuals_body():
     cards = "".join([
         detail_card("sparkle", "Prompt School",
             "A hands-on AI literacy workshop that teaches you to think with AI, not just type at it. Free public sessions, starting at Bowie State University, and a virtual course on the way.",
-            ["Three hours, zero experience required", "Learn to prompt, then build an agent", "A certificate you can show", "Next session: Nov 10, 2026"],
+            ["Three hours, zero experience required", "Learn to prompt, then build an agent", "A certificate you can show", "Next Bowie State session: new date coming"],
             "You leave able to put AI to work for yourself.",
-            '<span class="tw-tag tw-tag--green tw-tag--soft">Open now</span>'),
+            '<span class="tw-tag tw-tag--yellow tw-tag--soft">Next date soon</span>'),
         detail_card("eye", "Career Curiosity",
             "Explore careers through exposure and evidence before you commit to a path. Many people rule out whole fields on a first impression; a conversation and a few structured looks change that.",
             ["A conversation about where you are and where you could go", "Industry exploration and professional exposure", "Career foresight: how your field is changing", "Honest about what you would need to learn"],

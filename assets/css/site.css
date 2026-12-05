@@ -57,8 +57,8 @@
   --ring:             var(--tw-blue);
 
   /* ---- Tokens: typography ---- */
-  --font-display: 'Archivo', 'Arial Narrow', system-ui, sans-serif;
-  --font-body:    'Archivo', system-ui, -apple-system, sans-serif;
+  --font-display: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-body:    'DM Sans', system-ui, -apple-system, sans-serif;
   --font-mono:    'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
 
   --fw-thin: 300; --fw-regular: 400; --fw-medium: 500;
