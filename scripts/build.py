@@ -645,17 +645,17 @@ def speaking_hrds_body():
     slides_exists = os.path.exists(os.path.join(ROOT, HRDS_SLIDES_PDF.lstrip("/")))
     if slides_exists:
         slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="{h}" download>Download the slides (PDF) {d}</a>'.format(h=HRDS_SLIDES_PDF, d=svg("download", 18, 2.5))
-        slides_card = """<article class="tw-card tw-card--hard" style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
+        slides_card = """<article class="tw-card tw-card--hard" data-slides-card style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
         <span class="icon-chip-blue">{ic}</span>
         <div>
           <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;">Today&rsquo;s slides</h3>
           <p style="margin:0 0 14px;color:#000;line-height:1.5;">The deck as presented, to revisit and share with your team. PDF.</p>
-          <a class="tw-btn tw-btn--primary" href="{h}" download>Download the slides {d}</a> <a class="tw-btn tw-btn--outline" href="{z}" download>Full pack (ZIP)</a>
+          <div class="btn-row" style="gap:10px;"><a class="tw-btn tw-btn--primary" href="{h}" download>Download the slides {d}</a><a class="tw-btn tw-btn--outline" href="{z}" download>Full pack (ZIP)</a></div>
         </div>
       </article>""".format(ic=svg("download", 24), h=HRDS_SLIDES_PDF, z=HRDS_PACK_ZIP, d=svg("download", 16, 2.5))
     else:
         slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="{h}" download>Download the pack (ZIP) {d}</a>'.format(h=HRDS_PACK_ZIP, d=svg("download", 18, 2.5))
-        slides_card = """<article class="tw-card tw-card--hard" style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
+        slides_card = """<article class="tw-card tw-card--hard" data-slides-card style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
         <span class="icon-chip-blue">{ic}</span>
         <div>
           <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;">Today&rsquo;s slides</h3>
@@ -742,6 +742,8 @@ def speaking_hrds_body():
       [data-hrds-bio] img {{ width:140px !important; height:140px !important; }}
     }}
     @media (max-width: 560px) {{
+      [data-slides-card] {{ grid-template-columns: 1fr !important; }}
+      [data-slides-card] .tw-btn {{ white-space: normal; }}
       [data-src-row] {{ grid-template-columns: 1fr !important; }}
       [data-src-row] .tw-btn {{ justify-self:start; }}
     }}

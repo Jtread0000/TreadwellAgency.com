@@ -64,12 +64,12 @@
           <li><strong style="color:#000;">A simple hire, develop and measure plan</strong> for human capacity.</li>
         </ol>
       </div>
-      <article class="tw-card tw-card--hard" style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
+      <article class="tw-card tw-card--hard" data-slides-card style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
         <span class="icon-chip-blue"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
         <div>
           <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;">Today&rsquo;s slides</h3>
           <p style="margin:0 0 14px;color:#000;line-height:1.5;">The deck as presented, to revisit and share with your team. PDF.</p>
-          <a class="tw-btn tw-btn--primary" href="/speaking/hrds/Treadwell_HRD-Symposium-2026_The-Human-Advantage.pdf" download>Download the slides <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a> <a class="tw-btn tw-btn--outline" href="/speaking/hrds/Treadwell_HRDS-2026_Resource-Pack.zip" download>Full pack (ZIP)</a>
+          <div class="btn-row" style="gap:10px;"><a class="tw-btn tw-btn--primary" href="/speaking/hrds/Treadwell_HRD-Symposium-2026_The-Human-Advantage.pdf" download>Download the slides <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a><a class="tw-btn tw-btn--outline" href="/speaking/hrds/Treadwell_HRDS-2026_Resource-Pack.zip" download>Full pack (ZIP)</a></div>
         </div>
       </article>
     </div>
@@ -267,6 +267,8 @@
       [data-hrds-bio] img { width:140px !important; height:140px !important; }
     }
     @media (max-width: 560px) {
+      [data-slides-card] { grid-template-columns: 1fr !important; }
+      [data-slides-card] .tw-btn { white-space: normal; }
       [data-src-row] { grid-template-columns: 1fr !important; }
       [data-src-row] .tw-btn { justify-self:start; }
     }
