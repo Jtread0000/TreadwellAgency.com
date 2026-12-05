@@ -555,6 +555,206 @@ def contact_body():
     )
 
 
+
+# ---------------------------------------------------------------- SPEAKING: HRDS 2026
+HRDS_SLIDES_PDF = "/speaking/hrds/Treadwell_HRD-Symposium-2026_The-Human-Advantage.pdf"
+HRDS_LINKS = {
+    "coursera": "https://www.coursera.org/skills-reports/global",
+    "pwc": "https://www.pwc.com/gx/en/issues/artificial-intelligence/ai-jobs-barometer.html",
+    "iftf2036": "https://www.iftf.org/ten-year-forecast-2036/",
+    "iftf2011": "https://www.iftf.org/projects/future-work-skills-2020/",
+    "dell2030": "https://www.delltechnologies.com/asset/en-us/solutions/business-solutions/industry-market/realizing-2030-future-of-work.pdf",
+    "nasem": "https://nap.nationalacademies.org/catalog/27644",
+    "emerald": "https://www.emerald.com/insight/publication/doi/10.1108/9781802624892",
+    "techcrunch": "https://techcrunch.com/2026/01/05/lego-smart-brick-ces/",
+    "wef2025": "https://www3.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf",
+    "wef2026": "https://www.weforum.org/publications/four-futures-for-jobs-in-the-new-economy-ai-and-talent-in-2030/",
+    "deloitte": "https://www.deloitte.com/content/dam/insights/articles/2025/glob187692_global-human-capital-trends/DI_2025-Global-Human-Capital-Trends.pdf",
+    "elon2035": "https://imaginingthedigitalfuture.org/wp-content/uploads/2025/03/Being-Human-in-2035-ITDF-report.pdf",
+    "lee2025": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/",
+    "oecd": "https://www.oecd.org/content/dam/oecd/en/about/projects/edu/education-2040/1-1-learning-compass/OECD_Learning_Compass_2030_Concept_Note_Series.pdf",
+    "nesta": "https://media.nesta.org.uk/documents/the_future_of_skills_employment_in_2030_0.pdf",
+    "pew": "https://www.pewresearch.org/wp-content/uploads/sites/9/2017/05/PI_2017.05.03_Future-of-Job-Skills_FINAL.pdf",
+    "gdi": "https://gdi.ch/en/web/content/6889?unique=59dfbc29469a12bd12b8930bdf5ec34360aeaea3&download=true",
+    "rashidi": "https://www.hks.harvard.edu/centers/mrcbg/publications/awp/awp276",
+    "elon2026": "https://imaginingthedigitalfuture.org/wp-content/uploads/2026/03/ITDF-Human-Resilience-full-report-3.20.26.pdf",
+}
+
+HRDS_CITED = [
+    ("Coursera and Udemy", "Global Skills Report 2026", "2026", "coursera",
+     "Source of the Dr. Josh Pasek quote and the enrollment figures."),
+    ("PwC", "2026 Global AI Jobs Barometer", "2026", "pwc",
+     "Wage and productivity premiums in AI-exposed roles."),
+    ("Institute for the Future", "Ten-Year Forecast 2036: Flash Forecasts", "2026", "iftf2036",
+     "Discernment as the decade's most essential skill. A foresight forecast, not empirical research."),
+    ("Institute for the Future", "Future Work Skills 2020", "2011", "iftf2011",
+     "The ten skills forecast fifteen years ago, and what held up."),
+    ("Institute for the Future for Dell Technologies", "Realizing 2030: The Future of Work", "2019", "dell2030",
+     "Human and machine partnerships in the next era of work."),
+    ("National Academies of Sciences, Engineering, and Medicine", "Artificial Intelligence and the Future of Work", "2025", "nasem",
+     "What the evidence does and does not yet say about AI and jobs."),
+    ("Akkaya, B. and Ahmed, J.", "VUCA-RR Toward Industry 5.0, chapter 1 in Agile Management and VUCA-RR (Emerald)", "2022", "emerald",
+     "The VUCA-RR frame: rapidity and radicality added to volatility, uncertainty, complexity and ambiguity."),
+    ("TechCrunch", "LEGO SMART Brick at CES 2026", "Jan 5, 2026", "techcrunch",
+     "The brick that knows where it is: the opening image of the talk."),
+]
+
+HRDS_FURTHER = [
+    ("World Economic Forum", "The Future of Jobs Report 2025", "wef2025",
+     "Analytical thinking, resilience, flexibility and leadership top the employer skill list."),
+    ("World Economic Forum", "Four Futures for Jobs in the New Economy: AI and Talent in 2030", "wef2026",
+     "Four scenarios for how AI and talent could combine by 2030."),
+    ("Deloitte", "2025 Global Human Capital Trends", "deloitte",
+     "HR research on building workers' capacity to think deeply as AI takes on more tasks."),
+    ("Elon University, Imagining the Digital Future Center", "Being Human in 2035", "elon2035",
+     "Experts on how AI may change the way people think, decide and act."),
+    ("Lee et al., Carnegie Mellon and Microsoft Research", "The Impact of Generative AI on Critical Thinking (CHI 2025)", "lee2025",
+     "Survey of knowledge workers: confidence in AI lowers critical-thinking effort."),
+    ("OECD", "Learning Compass 2030 concept notes, including Transformative Competencies", "oecd",
+     "Coping with uncertainty and acting meaningfully when goals shift, as a human competency."),
+    ("Nesta and Pearson", "The Future of Skills: Employment in 2030", "nesta",
+     "Judgment, decision making and systems thinking rising in importance."),
+    ("Pew Research Center", "The Future of Jobs and Jobs Training", "pew",
+     "Experts on the hard-to-teach skills that will be valued most."),
+    ("Gottlieb Duttweiler Institute", "Future Skills: Four scenarios for the world of tomorrow", "gdi",
+     "Four scenarios and the skills each one calls for."),
+]
+
+HRDS_PREP = [
+    ("Rashidi, S., Harvard Kennedy School", "Future of Work in the Age of Automation, Augmentation, and Agentic AI (M-RCBG Associate Working Paper 276, 2026)", "rashidi",
+     "Why some entry-level tasks should stay human: they build the judgment senior roles need later."),
+    ("Anderson, J. and Rainie, L., Elon University", "Building a Human Resilience Infrastructure for the AI Age (2026)", "elon2026",
+     "Expert canvass on metacognition, discernment and epistemic vigilance."),
+]
+
+
+def hrds_source_row(pub, title, year, key, note):
+    yr = ' <span style="color:var(--text-body);font-weight:400;">({y})</span>'.format(y=year) if year else ""
+    return """<li style="padding:18px 0;border-top:1px solid rgba(10,10,10,.12);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 18px;align-items:start;" data-src-row>
+  <div style="min-width:0;">
+    <div style="font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--tw-blue);font-weight:700;">{pub}</div>
+    <div style="font-weight:800;font-size:18px;line-height:1.3;margin:4px 0 6px;">{title}{yr}</div>
+    <p style="margin:0;color:var(--text-body);line-height:1.5;max-width:62ch;">{note}</p>
+  </div>
+  <a class="tw-btn tw-btn--outline tw-btn--sm" href="{href}" target="_blank" rel="noopener" style="white-space:nowrap;">Open {arrow}</a>
+</li>""".format(pub=pub, title=title, yr=yr, note=note, href=HRDS_LINKS[key], arrow=svg("arrow", 16, 2.5))
+
+
+def speaking_hrds_body():
+    slides_exists = os.path.exists(os.path.join(ROOT, HRDS_SLIDES_PDF.lstrip("/")))
+    if slides_exists:
+        slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="{h}" download>Download the slides (PDF) {d}</a>'.format(h=HRDS_SLIDES_PDF, d=svg("download", 18, 2.5))
+        slides_card = """<article class="tw-card tw-card--hard" style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
+        <span class="icon-chip-blue">{ic}</span>
+        <div>
+          <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;">Today&rsquo;s slides</h3>
+          <p style="margin:0 0 14px;color:#000;line-height:1.5;">The deck as presented, to revisit and share with your team. PDF.</p>
+          <a class="tw-btn tw-btn--primary" href="{h}" download>Download the slides {d}</a>
+        </div>
+      </article>""".format(ic=svg("download", 24), h=HRDS_SLIDES_PDF, d=svg("download", 16, 2.5))
+    else:
+        slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="#reports">See the report pack {a}</a>'.format(a=svg("arrow", 18, 2.5))
+        slides_card = """<article class="tw-card tw-card--hard" style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
+        <span class="icon-chip-blue">{ic}</span>
+        <div>
+          <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;">Today&rsquo;s slides</h3>
+          <p style="margin:0;color:#000;line-height:1.5;">The deck PDF posts here right after the session. Subscribe below and we will send it to you.</p>
+        </div>
+      </article>""".format(ic=svg("download", 24))
+
+    cited = "".join(hrds_source_row(*r) for r in HRDS_CITED)
+    further = "".join(hrds_source_row(p, t, "", k, n) for p, t, k, n in HRDS_FURTHER)
+    prep = "".join(hrds_source_row(p, t, "", k, n) for p, t, k, n in HRDS_PREP)
+    speak_mailto = mailto("Speaking inquiry: The Human Advantage in the AI Era")
+
+    return """<div>
+  <div class="band" style="background:var(--tw-blue);padding:96px 28px 84px;overflow:hidden;">
+    <img class="motif" src="/assets/elements/White-Donut.png" alt="" aria-hidden="true" style="right:-90px;top:-60px;width:520px;opacity:.18;">
+    <div class="wrap">
+      {eb}
+      <h1 class="hero-h1" style="font-size:clamp(2.4rem,5.5vw,4.5rem);line-height:.95;color:#fff;max-width:14ch;">The Human Advantage in the AI&nbsp;Era</h1>
+      <p style="margin:22px 0 0;color:rgba(255,255,255,.9);font-weight:700;font-size:1.05rem;line-height:1.5;max-width:60ch;">2026 Human Resource Development Symposium &middot; Bowie State University<br>Saturday, December 5, 2026 &middot; 10:30 to 11:00 AM &middot; Beacon Room<br>Speaker: Jeremy Treadwell</p>
+      <p class="lead" style="color:rgba(255,255,255,.82);max-width:56ch;margin-top:18px;">Thanks for being in the room. This page holds the slides and every report behind the talk, so you can check any claim and go deeper. Report links open the publisher&rsquo;s own copy.</p>
+      <div class="btn-row" style="margin-top:30px;">
+        {slides_btn}
+        <a class="tw-btn tw-btn--inverse tw-btn--lg" href="#speaker">About the speaker</a>
+      </div>
+    </div>
+  </div>
+
+  <section style="background:var(--bg);padding:72px 28px 24px;">
+    <div class="wrap" style="max-width:1100px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start;" data-hrds-grid>
+      <div>
+        {eb2}
+        <h2 class="h2-display" style="margin:10px 0 14px;">What you leave with</h2>
+        <ol style="margin:0;padding-left:22px;display:grid;gap:12px;color:var(--text-body);line-height:1.55;font-size:1.02rem;">
+          <li><strong style="color:#000;">A working definition of discernment</strong> and four durable human capacities: judgment, foresight, ethics and adaptability.</li>
+          <li><strong style="color:#000;">Why experts offload and new hires outsource,</strong> and which entry-level work to protect because it builds judgment.</li>
+          <li><strong style="color:#000;">A simple hire, develop and measure plan</strong> for human capacity.</li>
+        </ol>
+      </div>
+      {slides_card}
+    </div>
+  </section>
+
+  <section id="reports" style="background:var(--bg);padding:48px 28px 24px;scroll-margin-top:90px;">
+    <div class="wrap" style="max-width:1100px;">
+      {eb3}
+      <h2 class="h2-display" style="margin:10px 0 6px;">Reports cited in the talk</h2>
+      <p style="margin:0 0 10px;color:var(--text-body);max-width:62ch;line-height:1.55;">In the order they appear. Each link goes to the publisher.</p>
+      <ul style="list-style:none;margin:0;padding:0;border-bottom:1px solid rgba(10,10,10,.12);">{cited}</ul>
+    </div>
+  </section>
+
+  <section style="background:var(--bg);padding:48px 28px 24px;">
+    <div class="wrap" style="max-width:1100px;">
+      {eb4}
+      <h2 class="h2-display" style="margin:10px 0 6px;">Further reading</h2>
+      <p style="margin:0 0 10px;color:var(--text-body);max-width:62ch;line-height:1.55;">The wider research the talk draws on. Free from each publisher.</p>
+      <ul style="list-style:none;margin:0;padding:0;border-bottom:1px solid rgba(10,10,10,.12);">{further}</ul>
+      <h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:36px 0 6px;text-transform:uppercase;letter-spacing:-.01em;">Also used in preparation</h3>
+      <ul style="list-style:none;margin:0;padding:0;border-bottom:1px solid rgba(10,10,10,.12);">{prep}</ul>
+    </div>
+  </section>
+
+  <section id="speaker" style="background:var(--bg);padding:48px 28px 80px;scroll-margin-top:90px;">
+    <div class="wrap" style="max-width:1100px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;" data-hrds-bio>
+      <img src="/speaking/hrds/jeremy-treadwell.jpg" alt="Jeremy Treadwell" width="180" height="180" style="width:180px;height:180px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:4px solid var(--tw-yellow);">
+      <div>
+        {eb5}
+        <h2 class="h2-display" style="margin:10px 0 12px;">Jeremy Treadwell</h2>
+        <p style="margin:0 0 12px;color:var(--text-body);line-height:1.6;max-width:68ch;">Jeremy works at the intersection of the future of work and human capacity. He is the founder of Treadwell Agency, a workforce preparedness and transformation firm focused on human capacity for 2040 and beyond, a Lecturer of Management in Bowie State University&rsquo;s College of Business, where he built and teaches a graduate course in enterprise AI strategy, and Co-Founder and COO of Simcia Security.</p>
+        <p style="margin:0 0 18px;color:var(--text-body);line-height:1.6;max-width:68ch;">As an Executive PhD student at Virginia Tech&rsquo;s Pamplin College of Business, he researches how leaders know, decide and act when AI answers everything. He is a certified foresight practitioner through the Institute for the Future, an ISACA Journal author, and has keynoted for SANS, ISACA and the Cybersecurity Summit of Minnesota.</p>
+        <div class="btn-row">
+          <a class="tw-btn tw-btn--primary" href="{speak}">Book Jeremy to speak {a}</a>
+          <a class="tw-btn tw-btn--outline" href="https://www.linkedin.com/in/jeremytreadwell" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {newsletter}
+  <style>
+    @media (max-width: 820px) {{
+      [data-hrds-grid], [data-hrds-bio] {{ grid-template-columns: 1fr !important; }}
+      [data-hrds-bio] img {{ width:140px !important; height:140px !important; }}
+    }}
+    @media (max-width: 560px) {{
+      [data-src-row] {{ grid-template-columns: 1fr !important; }}
+      [data-src-row] .tw-btn {{ justify-self:start; }}
+    }}
+  </style>
+</div>""".format(
+        eb=eyebrow("Featured session &middot; Resource pack", "var(--tw-yellow)"),
+        eb2=eyebrow("Takeaways"), eb3=eyebrow("Sources"), eb4=eyebrow("Go deeper"), eb5=eyebrow("About the speaker"),
+        slides_btn=slides_btn, slides_card=slides_card,
+        cited=cited, further=further, prep=prep, speak=speak_mailto, a=svg("arrow", 16, 2.5),
+        newsletter=newsletter_band("treadwellagency.com/speaking/hrds", "organization", "Take it with you",
+            "Get the slides and the next letter.",
+            "The Workforce Readiness letter: what AI is doing to work, and how to build the human capacity your organization will need. We will send the deck PDF and the report pack to this address."),
+    )
+
+
 # ---------------------------------------------------------------- SERVICES
 def services_body():
     cards = "".join([
@@ -1013,6 +1213,10 @@ PAGES = [
      "About — Treadwell Agency",
      "A human capability company. Founded in 2011, Treadwell Agency is a human-first transformation agency for the age of AI, partnering with corporations, institutions, and public agencies.",
      about_body),
+    ("speaking/hrds/index.html", "/speaking/hrds/", "",
+     "The Human Advantage in the AI Era: slides and report pack — Treadwell Agency",
+     "Slides, reports and sources from Jeremy Treadwell's featured session at the 2026 BSU Human Resource Development Symposium: discernment, durable human capacities, and a hire, develop and measure plan.",
+     speaking_hrds_body),
     ("404.html", "/404.html", "",
      "Page not found — Treadwell Agency",
      "The page you're looking for could not be found.",
