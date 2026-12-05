@@ -645,7 +645,7 @@ def hrds_source_row(pub, title, year, key, note):
 def speaking_hrds_body():
     slides_exists = os.path.exists(os.path.join(ROOT, HRDS_SLIDES_PDF.lstrip("/")))
     if slides_exists:
-        slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="{h}" download>Download the slides (PDF) {d}</a> <a class="tw-btn tw-btn--inverse tw-btn--lg" href="{b}" download>The HR brief (PDF)</a>'.format(h=HRDS_SLIDES_PDF, b=HRDS_BRIEF_PDF, d=svg("download", 18, 2.5))
+        slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="{h}" download>Slides (PDF) {d}</a> <a class="tw-btn tw-btn--inverse tw-btn--lg" href="{b}" download>HR brief (PDF) {d}</a>'.format(h=HRDS_SLIDES_PDF, b=HRDS_BRIEF_PDF, d=svg("download", 18, 2.5))
         slides_card = """<article class="tw-card tw-card--hard" data-slides-card style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
         <span class="icon-chip-blue">{ic}</span>
         <div>
@@ -688,7 +688,7 @@ def speaking_hrds_body():
       <p class="lead" style="color:rgba(255,255,255,.82);max-width:56ch;margin-top:18px;">Thanks for being in the room. This page holds the slides and every report behind the talk, so you can check any claim and go deeper. Report links open the publisher&rsquo;s own copy.</p>
       <div class="btn-row" style="margin-top:30px;">
         {slides_btn}
-        <a class="tw-btn tw-btn--ghost tw-btn--lg" href="{z}" download style="color:#fff;border-color:rgba(255,255,255,.5);">Everything as a ZIP</a>
+        <a class="tw-btn tw-btn--ghost tw-btn--lg" href="{z}" download style="color:#fff;border-color:rgba(255,255,255,.5);">Everything (ZIP)</a>
       </div>
     </div>
   </div>
@@ -765,6 +765,7 @@ def speaking_hrds_body():
     @media (max-width: 560px) {{
       [data-slides-card] {{ grid-template-columns: 1fr !important; }}
       [data-slides-card] .tw-btn {{ white-space: normal; }}
+      .band .btn-row .tw-btn {{ white-space: normal; }}
       [data-src-row] {{ grid-template-columns: 1fr !important; }}
       [data-src-row] .tw-btn {{ justify-self:start; }}
     }}
