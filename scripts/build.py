@@ -679,11 +679,11 @@ def speaking_hrds_body():
     speak_mailto = mailto("Speaking inquiry: The Human Advantage in the AI Era")
 
     return """<div>
-  <div class="band" style="background:var(--tw-blue);padding:96px 28px 84px;overflow:hidden;">
+  <div class="band" style="background:linear-gradient(45deg,#3A2FE6 0%,#271DCC 55%,#1E17A6 100%);padding:96px 28px 84px;overflow:hidden;">
     <img class="motif" src="/assets/elements/White-Donut.png" alt="" aria-hidden="true" style="right:-90px;top:-60px;width:520px;opacity:.18;">
     <div class="wrap">
       {eb}
-      <h1 class="hero-h1" style="font-size:clamp(2.4rem,5.5vw,4.5rem);line-height:.95;color:#fff;max-width:14ch;">The Human Advantage in the AI&nbsp;Era</h1>
+      <h1 class="hero-h1" style="font-size:clamp(2.4rem,5.5vw,4.5rem);line-height:.95;color:#fff;max-width:14ch;">The <span style="color:var(--tw-yellow);">Human</span> Advantage in the AI&nbsp;Era</h1>
       <p style="margin:22px 0 0;color:rgba(255,255,255,.9);font-weight:700;font-size:1.05rem;line-height:1.5;max-width:60ch;">2026 Human Resource Development Symposium &middot; Bowie State University<br>Saturday, December 5, 2026 &middot; 10:30 to 11:00 AM &middot; Beacon Room<br>Speaker: Jeremy Treadwell</p>
       <p class="lead" style="color:rgba(255,255,255,.82);max-width:56ch;margin-top:18px;">Thanks for being in the room. This page holds the slides and every report behind the talk, so you can check any claim and go deeper. Report links open the publisher&rsquo;s own copy.</p>
       <div class="btn-row" style="margin-top:30px;">
