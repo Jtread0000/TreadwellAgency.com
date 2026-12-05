@@ -558,6 +558,7 @@ def contact_body():
 
 # ---------------------------------------------------------------- SPEAKING: HRDS 2026
 HRDS_SLIDES_PDF = "/speaking/hrds/Treadwell_HRD-Symposium-2026_The-Human-Advantage.pdf"
+HRDS_PACK_ZIP = "/speaking/hrds/Treadwell_HRDS-2026_Resource-Pack.zip"
 HRDS_LINKS = {
     "coursera": "https://www.coursera.org/skills-reports/global",
     "pwc": "https://www.pwc.com/gx/en/services/ai/ai-jobs-barometer.html",
@@ -649,18 +650,19 @@ def speaking_hrds_body():
         <div>
           <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;">Today&rsquo;s slides</h3>
           <p style="margin:0 0 14px;color:#000;line-height:1.5;">The deck as presented, to revisit and share with your team. PDF.</p>
-          <a class="tw-btn tw-btn--primary" href="{h}" download>Download the slides {d}</a>
+          <a class="tw-btn tw-btn--primary" href="{h}" download>Download the slides {d}</a> <a class="tw-btn tw-btn--outline" href="{z}" download>Full pack (ZIP)</a>
         </div>
-      </article>""".format(ic=svg("download", 24), h=HRDS_SLIDES_PDF, d=svg("download", 16, 2.5))
+      </article>""".format(ic=svg("download", 24), h=HRDS_SLIDES_PDF, z=HRDS_PACK_ZIP, d=svg("download", 16, 2.5))
     else:
-        slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="#reports">See the report pack {a}</a>'.format(a=svg("arrow", 18, 2.5))
+        slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="{h}" download>Download the pack (ZIP) {d}</a>'.format(h=HRDS_PACK_ZIP, d=svg("download", 18, 2.5))
         slides_card = """<article class="tw-card tw-card--hard" style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
         <span class="icon-chip-blue">{ic}</span>
         <div>
           <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;">Today&rsquo;s slides</h3>
-          <p style="margin:0;color:#000;line-height:1.5;">The deck PDF posts here right after the session. Subscribe below and we will send it to you.</p>
+          <p style="margin:0 0 14px;color:#000;line-height:1.5;">The report pack is ready now as a ZIP: every source with its publisher link. The deck PDF joins it right after the session.</p>
+          <a class="tw-btn tw-btn--primary" href="{z}" download>Download the pack (ZIP) {d}</a>
         </div>
-      </article>""".format(ic=svg("download", 24))
+      </article>""".format(ic=svg("download", 24), z=HRDS_PACK_ZIP, d=svg("download", 16, 2.5))
 
     cited = "".join(hrds_source_row(*r) for r in HRDS_CITED)
     further = "".join(hrds_source_row(p, t, "", k, n) for p, t, k, n in HRDS_FURTHER)
@@ -750,8 +752,8 @@ def speaking_hrds_body():
         slides_btn=slides_btn, slides_card=slides_card,
         cited=cited, further=further, prep=prep, speak=speak_mailto, a=svg("arrow", 16, 2.5),
         newsletter=newsletter_band("treadwellagency.com/speaking/hrds", "organization", "Take it with you",
-            "Get the slides and the next letter.",
-            "The Workforce Readiness letter: what AI is doing to work, and how to build the human capacity your organization will need. We will send the deck PDF and the report pack to this address."),
+            "Think alongside us.",
+            "Optional. The Workforce Readiness letter: what AI is doing to work, and how to build the human capacity your organization will need. Occasional, never noisy. The pack above is yours either way."),
     )
 
 
