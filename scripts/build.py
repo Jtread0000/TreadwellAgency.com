@@ -559,7 +559,7 @@ def contact_body():
 # ---------------------------------------------------------------- SPEAKING: HRDS 2026
 HRDS_SLIDES_PDF = "/speaking/hrds/Treadwell_HRD-Symposium-2026_The-Human-Advantage.pdf"
 HRDS_PACK_ZIP = "/speaking/hrds/Treadwell_HRDS-2026_Resource-Pack.zip"
-HRDS_BRIEF_PDF = "/speaking/hrds/Treadwell_The-Modular-Workforce_HR-Brief.pdf"
+HRDS_BRIEF_PDF = "/speaking/hrds/Treadwell_The-Modular-Workforce.pdf"
 HRDS_LINKS = {
     "coursera": "https://www.coursera.org/skills-reports/global",
     "pwc": "https://www.pwc.com/gx/en/services/ai/ai-jobs-barometer.html",
@@ -645,7 +645,7 @@ def hrds_source_row(pub, title, year, key, note):
 def speaking_hrds_body():
     slides_exists = os.path.exists(os.path.join(ROOT, HRDS_SLIDES_PDF.lstrip("/")))
     if slides_exists:
-        slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="{h}" download>Slides (PDF) {d}</a> <a class="tw-btn tw-btn--inverse tw-btn--lg" href="{b}" download>HR brief (PDF) {d}</a>'.format(h=HRDS_SLIDES_PDF, b=HRDS_BRIEF_PDF, d=svg("download", 18, 2.5))
+        slides_btn = '<a class="tw-btn tw-btn--accent tw-btn--lg" href="{h}" download>Slides (PDF) {d}</a> <a class="tw-btn tw-btn--inverse tw-btn--lg" href="{b}" download>The Modular Workforce (PDF) {d}</a>'.format(h=HRDS_SLIDES_PDF, b=HRDS_BRIEF_PDF, d=svg("download", 18, 2.5))
         slides_card = """<article class="tw-card tw-card--hard" data-slides-card style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
         <span class="icon-chip-blue">{ic}</span>
         <div>
@@ -658,7 +658,7 @@ def speaking_hrds_body():
         <span class="icon-chip-wash" style="background:rgba(255,255,255,.14);color:#fff;">{ib}</span>
         <div>
           <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;color:#fff;">The Modular Workforce</h3>
-          <p style="margin:0 0 14px;color:rgba(255,255,255,.88);line-height:1.5;">Redefining skills evolution in the age of AI. A four page HR brief that distills the talk: the four human capacities, the evidence, and a hire, develop and measure plan. PDF.</p>
+          <p style="margin:0 0 14px;color:rgba(255,255,255,.88);line-height:1.5;">Redefining skills evolution in the age of AI. A four page brief that distills the talk: the four human capacities, the evidence, and a hire, develop and measure plan. PDF.</p>
           <a class="tw-btn tw-btn--accent" href="{b}" download>Download the brief {d}</a>
         </div>
       </article>""".format(ic=svg("download", 24), ib=svg("eye", 24), h=HRDS_SLIDES_PDF, z=HRDS_PACK_ZIP, b=HRDS_BRIEF_PDF, d=svg("download", 16, 2.5))
@@ -752,7 +752,7 @@ def speaking_hrds_body():
       <p style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1.05;font-size:clamp(1.3rem,2.6vw,2rem);margin:0 0 30px;max-width:22ch;">Rungs are fixed. Rails are laid. <span style="color:var(--tw-blue);">The workforce that wins is ready, resilient and reconfigurable.</span></p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;">
         <a class="tw-card tw-card--interactive" href="/ai-readiness/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h1}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">AI Readiness</h3><p style="margin:0;color:var(--text-body);">From experimentation to operating model. The AI Readiness Canvas and See. Solve. Scale., as an advisory relationship, a focused engagement or an enterprise program.</p></a>
-        <a class="tw-card tw-card--interactive" href="/workshops/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h2}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">Workshops and training</h3><p style="margin:0;color:var(--text-body);">Live, human-first sessions for leadership teams and whole workforces: AI for Business Growth, Prompt School, and discernment-based hiring and review practice built from this brief.</p></a>
+        <a class="tw-card tw-card--interactive" href="/workshops/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h2}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">Workshops and training</h3><p style="margin:0;color:var(--text-body);">Live, human-first sessions for leadership teams and whole workforces: AI for Business Growth, Prompt School, and discernment-based hiring and review practice built from The Modular Workforce.</p></a>
         <a class="tw-card tw-card--interactive" href="{speak}" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h3}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">Job design for the hybrid workforce</h3><p style="margin:0;color:var(--text-body);">Facilitated HR leadership sessions and readiness briefings on which roles change, which entry-level work to protect, and how to measure decision quality. Start the conversation.</p></a>
       </div>
     </div>

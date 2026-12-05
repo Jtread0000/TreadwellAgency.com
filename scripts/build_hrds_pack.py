@@ -63,7 +63,7 @@ Contents
 Live page: https://treadwellagency.com/speaking/hrds
 Newsletter (optional): same page, bottom of it.
 """ % ("- " + os.path.basename(SLIDES) + ": the slides as presented\n" if os.path.exists(SLIDES) else "- Slides: posted on the live page after the session\n",
-       "- " + os.path.basename(BRIEF) + ": The Modular Workforce, the four page HR brief\n" if os.path.exists(BRIEF) else "")
+       "- " + os.path.basename(BRIEF) + ": The Modular Workforce, the four page brief\n" if os.path.exists(BRIEF) else "")
 
 with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED) as z:
     z.write(pdf, "Treadwell_HRDS-2026_Report-Pack.pdf")
