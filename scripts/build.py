@@ -215,7 +215,7 @@ def belief_band():
     return """<section class="band" style="background:var(--tw-grad-charcoal);padding:92px 28px;overflow:hidden;">
   <img class="motif" src="/assets/elements/Yellow-Waves.png" alt="" aria-hidden="true" style="left:50%;top:50%;transform:translate(-50%,-50%);width:1200px;opacity:.14;">
   <div class="wrap" style="max-width:900px;text-align:center;">
-    <p style="font-family:var(--font-display);font-weight:900;font-size:clamp(1.7rem,3.4vw,2.8rem);letter-spacing:-.02em;line-height:1.08;color:#fff;margin:0;">Technology enables change.<br><span style="color:var(--tw-yellow);">People determine whether change succeeds.</span></p>
+    <p style="font-family:var(--font-display);font-weight:900;font-size:clamp(1.7rem,3.4vw,2.8rem);letter-spacing:-.02em;line-height:1.08;color:#fff;margin:0;">Technology keeps changing the work.<br><span style="color:var(--tw-yellow);">We build the adaptive skills that keep people ready and resilient.</span></p>
   </div>
 </section>"""
 
@@ -1163,7 +1163,7 @@ def about_body():
         {eb_story}
         <h2 class="h2-display" style="font-size:clamp(1.8rem,3.6vw,2.75rem);line-height:1.02;margin:14px 0 22px;max-width:20ch;">Fifteen years of turning change into capability</h2>
         <p class="lead" style="margin:0 0 18px;color:var(--text-body);line-height:1.65;">Founded in 2011, Treadwell Agency has been a focused leader in strategy, technology transformation, and security awareness &mdash; helping organizations meet each wave of change with confidence rather than fear.</p>
-        <p style="margin:0;color:var(--text-body);line-height:1.65;">What began as a strategy and security practice has grown into a human-first transformation agency for the age of AI. Through every shift, one thing has stayed constant: technology moves fast, but people determine whether change succeeds. Today we partner with corporations, institutions, and public agencies to prepare leaders, employees, and businesses for the future of work.</p>
+        <p style="margin:0;color:var(--text-body);line-height:1.65;">What began as a strategy and security practice has grown into a human-first transformation agency for the age of AI. Through every shift, one thing has stayed constant: technology moves fast, and the people who thrive are the ones with adaptive skills, ready and resilient for whatever comes next. Today we partner with corporations, institutions, and public agencies to prepare leaders, employees, and businesses for the future of work.</p>
       </div>
       <article class="tw-card tw-card--hard">
         <div style="font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--tw-blue);">Established</div>
