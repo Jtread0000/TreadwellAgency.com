@@ -19,6 +19,8 @@
       var msg = form.querySelector('.nl-msg');
       var email = (form.email.value || '').trim();
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msg.textContent = 'Enter an email address.'; return; }
+      var chips = form.querySelectorAll('input[name=audience]');
+      if (chips.length && !form.querySelector('input[name=audience]:checked')) { msg.textContent = 'Tell us which letter you want: person or company.'; return; }
       var btn = form.querySelector('button'); btn.disabled = true; msg.textContent = 'Adding you…';
       fetch('https://joinpromptschool.com/api/subscribe', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },

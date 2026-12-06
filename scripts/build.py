@@ -222,7 +222,7 @@ def belief_band():
 
 def newsletter_band(source, audience, kicker, title, copy):
     chips = "" if audience else """<div role="radiogroup" aria-label="I am" style="display:flex;gap:8px;flex-wrap:wrap;">
-        <label style="display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:2px solid #000;border-radius:999px;background:#fff;font-weight:700;cursor:pointer;"><input type="radio" name="audience" value="individual" checked> I am a person</label>
+        <label style="display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:2px solid #000;border-radius:999px;background:#fff;font-weight:700;cursor:pointer;"><input type="radio" name="audience" value="individual"> I am a person</label>
         <label style="display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:2px solid #000;border-radius:999px;background:#fff;font-weight:700;cursor:pointer;"><input type="radio" name="audience" value="organization"> I am with a company</label>
       </div>"""
     return """<section class="band" style="background:var(--tw-grad-yellow);padding:72px 28px;">
