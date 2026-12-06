@@ -212,7 +212,7 @@ def eyebrow(text, color="var(--tw-blue)"):
 
 
 def belief_band():
-    return """<section class="band" style="background:var(--tw-black);padding:92px 28px;overflow:hidden;">
+    return """<section class="band" style="background:var(--tw-grad-charcoal);padding:92px 28px;overflow:hidden;">
   <img class="motif" src="/assets/elements/Yellow-Waves.png" alt="" aria-hidden="true" style="left:50%;top:50%;transform:translate(-50%,-50%);width:1200px;opacity:.14;">
   <div class="wrap" style="max-width:900px;text-align:center;">
     <p style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:clamp(1.7rem,3.4vw,2.8rem);letter-spacing:-.02em;line-height:1.08;color:#fff;margin:0;">Technology enables change.<br><span style="color:var(--tw-yellow);">People determine whether change succeeds.</span></p>
@@ -225,7 +225,7 @@ def newsletter_band(source, audience, kicker, title, copy):
         <label style="display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:2px solid #000;border-radius:999px;background:#fff;font-weight:700;cursor:pointer;"><input type="radio" name="audience" value="individual" checked> I am a person</label>
         <label style="display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:2px solid #000;border-radius:999px;background:#fff;font-weight:700;cursor:pointer;"><input type="radio" name="audience" value="organization"> I am with a company</label>
       </div>"""
-    return """<section class="band" style="background:var(--tw-yellow);padding:72px 28px;">
+    return """<section class="band" style="background:var(--tw-grad-yellow);padding:72px 28px;">
   <div class="wrap" style="max-width:1000px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;" data-nl-grid>
     <div>
       <div style="font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#000;">{kicker}</div>
@@ -249,7 +249,7 @@ def cta_strip(heading, body_html, btn_label, btn_href, btn_variant="accent"):
         if body_html
         else ""
     )
-    return """<section style="background:var(--tw-neutral-50);padding:0 28px 96px;">
+    return """<section style="background:var(--tw-neutral-50);padding:88px 28px 96px;">
   <div class="wrap" style="max-width:1000px;text-align:center;">
     <h3 style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em;margin:0 0 18px;">{h}</h3>
     {body}
@@ -356,7 +356,7 @@ def home_body():
     </div>
   </div>
 
-  <section class="band" style="background:var(--tw-blue);padding:88px 28px;overflow:hidden;">
+  <section class="band" style="background:var(--tw-grad-blue);padding:88px 28px;overflow:hidden;">
     <img class="motif" src="/assets/elements/White-Donut.png" alt="" aria-hidden="true" style="right:-120px;top:50%;transform:translateY(-50%);width:520px;opacity:.5;">
     <div class="wrap" style="max-width:1000px;">
       {eb_phil}
@@ -488,7 +488,7 @@ def organizations_body():
         ]
     )
     return """<div>
-  <div class="band" style="background:var(--tw-blue);padding:104px 28px 92px;overflow:hidden;">
+  <div class="band" style="background:var(--tw-grad-blue);padding:104px 28px 92px;overflow:hidden;">
     <img class="motif" src="/assets/elements/White-Donut.png" alt="" aria-hidden="true" style="right:-80px;top:-40px;width:480px;opacity:.5;">
     <div class="wrap">
       {eb}
@@ -527,7 +527,7 @@ def organizations_body():
 # ---------------------------------------------------------------- CONTACT
 def contact_body():
     return """<div>
-  <div class="band" style="background:var(--tw-black);padding:96px 28px 84px;overflow:hidden;">
+  <div class="band" style="background:var(--tw-grad-charcoal);padding:96px 28px 84px;overflow:hidden;">
     <img class="motif" src="/assets/elements/Yellow-Waves.png" alt="" aria-hidden="true" style="left:50%;top:50%;transform:translate(-50%,-50%);width:1200px;opacity:.14;">
     <div class="wrap">
       {eb}
@@ -679,7 +679,7 @@ def speaking_hrds_body():
     speak_mailto = mailto("Speaking inquiry: The Human Advantage in the AI Era")
 
     return """<div>
-  <div class="band" style="background:linear-gradient(45deg,#3A2FE6 0%,#271DCC 55%,#1E17A6 100%);padding:96px 28px 84px;overflow:hidden;">
+  <div class="band" style="background:var(--tw-grad-blue);padding:96px 28px 84px;overflow:hidden;">
     <img class="motif" src="/assets/elements/White-Donut.png" alt="" aria-hidden="true" style="right:-90px;top:-60px;width:520px;opacity:.18;">
     <div class="wrap">
       {eb}
@@ -800,7 +800,7 @@ def services_body():
             "A clear, responsible path from pilot to value."),
     ])
     return """<div>
-  <div class="band" style="background:var(--tw-blue);padding:96px 28px 84px;overflow:hidden;">
+  <div class="band" style="background:var(--tw-grad-blue);padding:96px 28px 84px;overflow:hidden;">
     <img class="motif" src="/assets/elements/White-Donut.png" alt="" aria-hidden="true" style="right:-80px;top:-40px;width:480px;opacity:.5;">
     <div class="wrap">
       {eb}
@@ -839,7 +839,7 @@ def training_body():
             "A security-aware culture, audit-ready."),
     ])
     return """<div>
-  <div class="band" style="background:var(--tw-black);padding:96px 28px 84px;overflow:hidden;">
+  <div class="band" style="background:var(--tw-grad-charcoal);padding:96px 28px 84px;overflow:hidden;">
     <img class="motif" src="/assets/elements/Yellow-Circle.png" alt="" aria-hidden="true" style="right:-70px;bottom:-70px;width:540px;opacity:.5;">
     <div class="wrap">
       {eb}
@@ -883,7 +883,7 @@ def workshops_body():
             "A team that grows the business with AI.", tag_html=biz_tag),
     ])
     return """<div>
-  <div class="band" style="background:var(--tw-black);padding:96px 28px 84px;overflow:hidden;">
+  <div class="band" style="background:var(--tw-grad-charcoal);padding:96px 28px 84px;overflow:hidden;">
     <img class="motif" src="/assets/elements/White-Donut.png" alt="" aria-hidden="true" style="right:-70px;bottom:-70px;width:540px;opacity:.45;">
     <div class="wrap">
       {eb}
@@ -967,7 +967,7 @@ def readiness_body():
     </div>
   </div>
 
-  <section class="band" style="background:var(--tw-blue);padding:92px 28px;overflow:hidden;">
+  <section class="band" style="background:var(--tw-grad-blue);padding:92px 28px;overflow:hidden;">
     <img class="motif" src="/assets/elements/White-Track.png" alt="" aria-hidden="true" style="right:-140px;top:-80px;width:620px;opacity:.5;">
     <div class="wrap">
       {eb_method}
@@ -979,7 +979,7 @@ def readiness_body():
     </div>
   </section>
 
-  <section class="band" style="background:var(--tw-black);padding:92px 28px;overflow:hidden;">
+  <section class="band" style="background:var(--tw-grad-charcoal);padding:92px 28px;overflow:hidden;">
     <img class="motif" src="/assets/elements/Yellow-Waves.png" alt="" aria-hidden="true" style="left:-160px;bottom:-120px;width:640px;opacity:.14;">
     <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:56px;align-items:center;">
       <div>
@@ -1075,7 +1075,7 @@ def approach_body():
     </div>
   </div>
 
-  <section class="band" style="background:var(--tw-black);padding:96px 28px;overflow:hidden;">
+  <section class="band" style="background:var(--tw-grad-charcoal);padding:96px 28px;overflow:hidden;">
     <img class="motif" src="/assets/elements/Red-Fractal.png" alt="" aria-hidden="true" style="right:-120px;top:-60px;width:680px;opacity:.5;">
     <div class="wrap" style="max-width:1100px;">
       {eb_gap}
@@ -1105,7 +1105,7 @@ def approach_body():
     </div>
   </section>
 
-  <section class="band" style="background:var(--tw-blue);padding:96px 28px;overflow:hidden;">
+  <section class="band" style="background:var(--tw-grad-blue);padding:96px 28px;overflow:hidden;">
     <img class="motif" src="/assets/elements/White-Circle.png" alt="" aria-hidden="true" style="right:-90px;bottom:-70px;width:460px;opacity:.5;">
     <div class="wrap" style="max-width:1000px;">
       {eb_pov}
@@ -1148,7 +1148,7 @@ def about_body():
         for t in ["Strategy &amp; digital maturity", "Technology transformation", "Security awareness", "Workforce development", "Based in Prince George&rsquo;s County, Maryland"]
     )
     return """<div>
-  <div class="band" style="background:var(--tw-blue);padding:96px 28px 84px;overflow:hidden;">
+  <div class="band" style="background:var(--tw-grad-blue);padding:96px 28px 84px;overflow:hidden;">
     <img class="motif" src="/assets/elements/White-Donut.png" alt="" aria-hidden="true" style="right:-60px;bottom:-60px;width:500px;opacity:.5;">
     <div class="wrap" style="max-width:1100px;">
       {eb}

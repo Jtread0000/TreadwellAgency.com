@@ -38,8 +38,11 @@
   --tw-neutral-800:   #23232B;
   --tw-neutral-900:   #131318;
 
-  --tw-grad-yellow:   linear-gradient(150deg, var(--tw-yellow-bright) 0%, var(--tw-yellow) 62%, #E8A800 100%);
-  --tw-grad-blue:     linear-gradient(150deg, #3A2FE6 0%, var(--tw-blue) 55%, var(--tw-blue-700) 100%);
+  /* brand gradients: one per color, 45deg (brand repo tokens.css, Dec 5 2026) */
+  --tw-grad-yellow:   linear-gradient(45deg, #EFE605 0%, #F4C500 100%);
+  --tw-grad-blue:     linear-gradient(45deg, #3A2FE6 0%, #271DCC 55%, #1E17A6 100%);
+  --tw-grad-red:      linear-gradient(45deg, #FF220C 0%, #B80F00 100%);
+  --tw-grad-charcoal: linear-gradient(45deg, #23232B 0%, #0A0A0A 100%);
 
   --brand:            var(--tw-blue);
   --accent:           var(--tw-red);
@@ -172,11 +175,11 @@ section, .band { position: relative; }
 .tw-btn--sm { --_pad-y: 9px; --_pad-x: 16px; --_fs: 13px; }
 .tw-btn--lg { --_pad-y: 18px; --_pad-x: 34px; --_fs: 17px; }
 .tw-btn--block { display: flex; width: 100%; }
-.tw-btn--primary { background: var(--tw-blue); color: #fff; }
+.tw-btn--primary { background: var(--tw-grad-blue); color: #fff; }
 .tw-btn--primary:hover { background: var(--tw-blue-700); color: #fff; }
-.tw-btn--accent { background: var(--tw-red); color: #fff; }
+.tw-btn--accent { background: var(--tw-grad-red); color: #fff; }
 .tw-btn--accent:hover { background: var(--tw-red-700); color: #fff; }
-.tw-btn--signal { background: var(--tw-yellow); color: var(--tw-black); }
+.tw-btn--signal { background: var(--tw-grad-yellow); color: var(--tw-black); }
 .tw-btn--signal:hover { background: var(--tw-yellow-bright); color: var(--tw-black); }
 .tw-btn--outline { background: transparent; color: var(--tw-blue); border-color: var(--tw-blue); }
 .tw-btn--outline:hover { background: var(--tw-blue); color: #fff; }
@@ -198,9 +201,9 @@ section, .band { position: relative; }
 }
 .tw-card--elevated { border-color: transparent; box-shadow: var(--shadow-md); }
 .tw-card--hard { border: 2px solid var(--tw-black); border-radius: var(--radius-md); box-shadow: var(--shadow-hard-blue); }
-.tw-card--blue { background: var(--tw-blue); border-color: transparent; color: #fff; }
-.tw-card--signal { background: var(--tw-yellow); border-color: transparent; color: var(--tw-black); }
-.tw-card--dark { background: var(--tw-black); border-color: transparent; color: #fff; }
+.tw-card--blue { background: var(--tw-grad-blue); border-color: transparent; color: #fff; }
+.tw-card--signal { background: var(--tw-grad-yellow); border-color: transparent; color: var(--tw-black); }
+.tw-card--dark { background: var(--tw-grad-charcoal); border-color: transparent; color: #fff; }
 .tw-card--interactive { cursor: pointer; }
 .tw-card--interactive.tw-card--hard:hover { transform: translate(-2px,-2px); box-shadow: 9px 9px 0 var(--tw-blue); }
 .tw-card--interactive.tw-card--plain:hover { border-color: var(--tw-blue); }
@@ -296,12 +299,12 @@ section, .band { position: relative; }
    Shared section / content primitives
    ============================================================ */
 .hero-h1 {
-  font-family: var(--font-display); font-weight: 900; text-transform: uppercase;
+  font-family: var(--font-display); font-weight: 1000; font-variation-settings: 'opsz' 14; text-transform: uppercase;
   letter-spacing: -.02em; margin: 18px 0 0;
 }
 .lead { font-size: var(--fs-lg); line-height: 1.55; }
 .h2-display {
-  font-family: var(--font-display); font-weight: 900; text-transform: uppercase;
+  font-family: var(--font-display); font-weight: 1000; font-variation-settings: 'opsz' 14; text-transform: uppercase;
   letter-spacing: -.02em;
 }
 .chip {
