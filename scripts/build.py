@@ -215,7 +215,7 @@ def belief_band():
     return """<section class="band" style="background:var(--tw-grad-charcoal);padding:92px 28px;overflow:hidden;">
   <img class="motif" src="/assets/elements/Yellow-Waves.png" alt="" aria-hidden="true" style="left:50%;top:50%;transform:translate(-50%,-50%);width:1200px;opacity:.14;">
   <div class="wrap" style="max-width:900px;text-align:center;">
-    <p style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:clamp(1.7rem,3.4vw,2.8rem);letter-spacing:-.02em;line-height:1.08;color:#fff;margin:0;">Technology enables change.<br><span style="color:var(--tw-yellow);">People determine whether change succeeds.</span></p>
+    <p style="font-family:var(--font-display);font-weight:900;font-size:clamp(1.7rem,3.4vw,2.8rem);letter-spacing:-.02em;line-height:1.08;color:#fff;margin:0;">Technology enables change.<br><span style="color:var(--tw-yellow);">People determine whether change succeeds.</span></p>
   </div>
 </section>"""
 
@@ -229,7 +229,7 @@ def newsletter_band(source, audience, kicker, title, copy):
   <div class="wrap" style="max-width:1000px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;" data-nl-grid>
     <div>
       <div style="font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#000;">{kicker}</div>
-      <h3 style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em;line-height:1.02;margin:12px 0 10px;color:#000;">{title}</h3>
+      <h3 style="font-family:var(--font-display);font-weight:900;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em;line-height:1.02;margin:12px 0 10px;color:#000;">{title}</h3>
       <p style="margin:0;color:#000;line-height:1.55;max-width:48ch;">{copy}</p>
     </div>
     <form class="nl-form" data-source="{src}" data-audience="{aud}" style="display:grid;gap:10px;" novalidate>
@@ -251,7 +251,7 @@ def cta_strip(heading, body_html, btn_label, btn_href, btn_variant="accent"):
     )
     return """<section style="background:var(--tw-neutral-50);padding:88px 28px 96px;">
   <div class="wrap" style="max-width:1000px;text-align:center;">
-    <h3 style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em;margin:0 0 18px;">{h}</h3>
+    <h3 style="font-family:var(--font-display);font-weight:900;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em;margin:0 0 18px;">{h}</h3>
     {body}
     <a class="tw-btn tw-btn--{v} tw-btn--lg" href="{href}">{label}</a>
   </div>
@@ -265,11 +265,11 @@ def detail_card(icon, title, para, checks, outcome, tag_html=""):
     if tag_html:
         head = (
             '<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;">'
-            '<h3 style="font-family:var(--font-display);font-weight:800;font-size:24px;margin:0;text-transform:uppercase;letter-spacing:-.01em;">{t}</h3>{tag}</div>'
+            '<h3 style="font-family:var(--font-display);font-weight:800;font-size:24px;margin:0;letter-spacing:-.01em;">{t}</h3>{tag}</div>'
         ).format(t=title, tag=tag_html)
     else:
         head = (
-            '<h3 style="font-family:var(--font-display);font-weight:800;font-size:24px;margin:0 0 8px;text-transform:uppercase;letter-spacing:-.01em;">{t}</h3>'
+            '<h3 style="font-family:var(--font-display);font-weight:800;font-size:24px;margin:0 0 8px;letter-spacing:-.01em;">{t}</h3>'
         ).format(t=title)
     return """<article class="tw-card tw-card--plain">
   <div class="detail-grid">
@@ -297,7 +297,7 @@ def home_body():
         """<article class="tw-card tw-card--hard">
       <div style="display:flex;flex-direction:column;gap:14px;height:100%;">
         <span class="icon-chip-blue">{icon}</span>
-        <h3 style="font-family:var(--font-display);font-weight:800;font-size:23px;margin:0;text-transform:uppercase;letter-spacing:-.01em;">{t}</h3>
+        <h3 style="font-family:var(--font-display);font-weight:800;font-size:23px;margin:0;letter-spacing:-.01em;">{t}</h3>
         <p style="margin:0;color:var(--text-body);line-height:1.55;">{d}</p>
       </div>
     </article>""".format(icon=svg(ic, 24), t=t, d=d)
@@ -310,7 +310,7 @@ def home_body():
       <div class="topic-grid" style="display:grid;grid-template-columns:1.4fr 1fr;gap:36px;align-items:center;">
         <div>
           {eb}
-          <h3 style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em;line-height:1.02;margin:14px 0 12px;">Prompt School</h3>
+          <h3 style="font-family:var(--font-display);font-weight:900;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em;line-height:1.02;margin:14px 0 12px;">Prompt School</h3>
           <p style="margin:0 0 22px;color:rgba(10,10,10,.78);line-height:1.55;max-width:52ch;">A hands-on, three-hour workshop in two levels. 1.0 teaches your people to brief an AI so it does what they mean. 2.0 has them build a real workflow and leave with an agent they made. On site or online, for schools, small businesses, and teams. Next public session: Bowie State University, new date coming.</p>
           <a class="tw-btn tw-btn--primary" href="https://joinpromptschool.com">See Prompt School</a>
         </div>
@@ -341,13 +341,13 @@ def home_body():
       <div class="doors" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;max-width:760px;">
         <a class="tw-card tw-card--interactive" href="/individuals/" style="display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--tw-black);background:#fff;">
           <span style="font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--tw-blue);">I am a person</span>
-          <span style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:24px;letter-spacing:-.01em;line-height:1.05;">Evolve your career</span>
+          <span style="font-family:var(--font-display);font-weight:900;font-size:24px;letter-spacing:-.01em;line-height:1.05;">Evolve your career</span>
           <span style="color:var(--text-body);line-height:1.5;">Explore what you could become, build the capabilities to get there, and keep up as work changes.</span>
           <span style="font-weight:700;color:var(--tw-blue);margin-top:auto;">For individuals {arrow}</span>
         </a>
         <a class="tw-card tw-card--interactive" href="/organizations/" style="display:flex;flex-direction:column;gap:10px;text-decoration:none;color:#fff;background:var(--tw-black);">
           <span style="font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--tw-yellow);">I am a company</span>
-          <span style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:24px;letter-spacing:-.01em;line-height:1.05;">Ready your workforce</span>
+          <span style="font-family:var(--font-display);font-weight:900;font-size:24px;letter-spacing:-.01em;line-height:1.05;">Ready your workforce</span>
           <span style="color:rgba(255,255,255,.82);line-height:1.5;">AI readiness, workforce transformation, and the training that makes the technology worth it.</span>
           <span style="font-weight:700;color:var(--tw-yellow);margin-top:auto;">For organizations {arrow}</span>
         </a>
@@ -439,7 +439,7 @@ def individuals_body():
         <div class="topic-grid">
           <div>
             {eb_wl}
-            <h3 style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em;line-height:1.02;margin:14px 0 12px;">Join the CareerReady waitlist</h3>
+            <h3 style="font-family:var(--font-display);font-weight:900;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.02em;line-height:1.02;margin:14px 0 12px;">Join the CareerReady waitlist</h3>
             <p style="margin:0 0 22px;color:rgba(10,10,10,.78);line-height:1.55;max-width:52ch;">Three questions. Where you are, where you think you could go, and what you believe you are missing. Your answers shape the program and you hear first when it opens.</p>
             <a class="tw-btn tw-btn--primary" href="{waitlist}">Join the waitlist</a>
           </div>
@@ -476,7 +476,7 @@ def organizations_body():
     cards = "".join(
         """<a class="tw-card tw-card--interactive" href="{href}" style="display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit;">
       <span class="icon-chip-blue">{icon}</span>
-      <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0;text-transform:uppercase;letter-spacing:-.01em;">{t}</h3>
+      <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0;letter-spacing:-.01em;">{t}</h3>
       <p style="margin:0;color:var(--text-body);line-height:1.55;">{d}</p>
       <span style="font-weight:700;color:var(--tw-blue);margin-top:auto;">{l} {arrow}</span>
     </a>""".format(icon=svg(ic, 24), t=t, d=d, href=h, l=l, arrow=svg("arrow", 16, 2.5))
@@ -541,9 +541,9 @@ def contact_body():
   </div>
   <section style="background:var(--bg);padding:72px 28px;">
     <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;">
-      <a class="tw-card tw-card--interactive" href="/individuals/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{i1}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">For individuals</h3><p style="margin:0;color:var(--text-body);">Prompt School, career conversations, the CareerReady waitlist.</p></a>
-      <a class="tw-card tw-card--interactive" href="/organizations/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{i2}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">For organizations</h3><p style="margin:0;color:var(--text-body);">AI readiness, training, transformation, workshops.</p></a>
-      <a class="tw-card tw-card--interactive" href="https://simciasecurity.com" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{i3}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">Cybersecurity</h3><p style="margin:0;color:var(--text-body);">Compliance and human-risk advisory run through Simcia Security.</p></a>
+      <a class="tw-card tw-card--interactive" href="/individuals/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{i1}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;">For individuals</h3><p style="margin:0;color:var(--text-body);">Prompt School, career conversations, the CareerReady waitlist.</p></a>
+      <a class="tw-card tw-card--interactive" href="/organizations/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{i2}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;">For organizations</h3><p style="margin:0;color:var(--text-body);">AI readiness, training, transformation, workshops.</p></a>
+      <a class="tw-card tw-card--interactive" href="https://simciasecurity.com" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{i3}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;">Cybersecurity</h3><p style="margin:0;color:var(--text-body);">Compliance and human-risk advisory run through Simcia Security.</p></a>
     </div>
   </section>
   {newsletter}
@@ -649,7 +649,7 @@ def speaking_hrds_body():
         slides_card = """<article class="tw-card tw-card--hard" data-slides-card style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
         <span class="icon-chip-blue">{ic}</span>
         <div>
-          <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;">Today&rsquo;s slides</h3>
+          <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;letter-spacing:-.01em;">Today&rsquo;s slides</h3>
           <p style="margin:0 0 14px;color:#000;line-height:1.5;">The deck as presented, to revisit and share with your team. PDF.</p>
           <div class="btn-row" style="gap:10px;"><a class="tw-btn tw-btn--primary" href="{h}" download>Download the slides {d}</a><a class="tw-btn tw-btn--outline" href="{z}" download>Full pack (ZIP)</a></div>
         </div>
@@ -657,7 +657,7 @@ def speaking_hrds_body():
       <article class="tw-card tw-card--hard" data-slides-card style="background:var(--tw-blue);color:#fff;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
         <span class="icon-chip-wash" style="background:rgba(255,255,255,.14);color:#fff;">{ib}</span>
         <div>
-          <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;color:#fff;">The Modular Workforce</h3>
+          <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;letter-spacing:-.01em;color:#fff;">The Modular Workforce</h3>
           <p style="margin:0 0 14px;color:rgba(255,255,255,.88);line-height:1.5;">Redefining skills evolution in the age of AI. A four page brief that distills the talk: the four human capacities, the evidence, and a hire, develop and measure plan. PDF.</p>
           <a class="tw-btn tw-btn--accent" href="{b}" download>Download the brief {d}</a>
         </div>
@@ -667,7 +667,7 @@ def speaking_hrds_body():
         slides_card = """<article class="tw-card tw-card--hard" data-slides-card style="background:var(--tw-yellow);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;">
         <span class="icon-chip-blue">{ic}</span>
         <div>
-          <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em;">Today&rsquo;s slides</h3>
+          <h3 style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:0 0 4px;letter-spacing:-.01em;">Today&rsquo;s slides</h3>
           <p style="margin:0 0 14px;color:#000;line-height:1.5;">The report pack is ready now as a ZIP: every source with its publisher link. The deck PDF joins it right after the session.</p>
           <a class="tw-btn tw-btn--primary" href="{z}" download>Download the pack (ZIP) {d}</a>
         </div>
@@ -723,7 +723,7 @@ def speaking_hrds_body():
       <h2 class="h2-display" style="margin:10px 0 6px;">Further reading</h2>
       <p style="margin:0 0 10px;color:var(--text-body);max-width:62ch;line-height:1.55;">The wider research the talk draws on. Free from each publisher.</p>
       <ul style="list-style:none;margin:0;padding:0;border-bottom:1px solid rgba(10,10,10,.12);">{further}</ul>
-      <h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:36px 0 6px;text-transform:uppercase;letter-spacing:-.01em;">Also used in preparation</h3>
+      <h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:36px 0 6px;letter-spacing:-.01em;">Also used in preparation</h3>
       <ul style="list-style:none;margin:0;padding:0;border-bottom:1px solid rgba(10,10,10,.12);">{prep}</ul>
     </div>
   </section>
@@ -749,11 +749,11 @@ def speaking_hrds_body():
       {eb6}
       <h2 class="h2-display" style="margin:10px 0 12px;">How Treadwell helps</h2>
       <p style="margin:0 0 26px;color:var(--text-body);max-width:66ch;line-height:1.6;">Treadwell Agency is a human capability and workforce transformation firm. We solve for the human factor: we start from your outcomes, not the tools, and build the capacity of your people faster than technology adds complexity. That includes HR leadership discussions around job design for the hybrid workforce: which work stays human, which moves to machines, and how judgment keeps getting built.</p>
-      <p style="font-family:var(--font-display);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1.05;font-size:clamp(1.3rem,2.6vw,2rem);margin:0 0 30px;max-width:22ch;">Rungs are fixed. Rails are laid. <span style="color:var(--tw-blue);">The workforce that wins is ready, resilient and reconfigurable.</span></p>
+      <p style="font-family:var(--font-display);font-weight:900;letter-spacing:-.02em;line-height:1.05;font-size:clamp(1.3rem,2.6vw,2rem);margin:0 0 30px;max-width:22ch;">Rungs are fixed. Rails are laid. <span style="color:var(--tw-blue);">The workforce that wins is ready, resilient and reconfigurable.</span></p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;">
-        <a class="tw-card tw-card--interactive" href="/ai-readiness/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h1}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">AI Readiness</h3><p style="margin:0;color:var(--text-body);">From experimentation to operating model. The AI Readiness Canvas and See. Solve. Scale., as an advisory relationship, a focused engagement or an enterprise program.</p></a>
-        <a class="tw-card tw-card--interactive" href="/workshops/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h2}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">Workshops and training</h3><p style="margin:0;color:var(--text-body);">Live, human-first sessions for leadership teams and whole workforces: AI for Business Growth, Prompt School, and discernment-based hiring and review practice built from The Modular Workforce.</p></a>
-        <a class="tw-card tw-card--interactive" href="{speak}" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h3}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;text-transform:uppercase;">Job design for the hybrid workforce</h3><p style="margin:0;color:var(--text-body);">Facilitated HR leadership sessions and readiness briefings on which roles change, which entry-level work to protect, and how to measure decision quality. Start the conversation.</p></a>
+        <a class="tw-card tw-card--interactive" href="/ai-readiness/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h1}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;">AI Readiness</h3><p style="margin:0;color:var(--text-body);">From experimentation to operating model. The AI Readiness Canvas and See. Solve. Scale., as an advisory relationship, a focused engagement or an enterprise program.</p></a>
+        <a class="tw-card tw-card--interactive" href="/workshops/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h2}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;">Workshops and training</h3><p style="margin:0;color:var(--text-body);">Live, human-first sessions for leadership teams and whole workforces: AI for Business Growth, Prompt School, and discernment-based hiring and review practice built from The Modular Workforce.</p></a>
+        <a class="tw-card tw-card--interactive" href="{speak}" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:8px;"><span class="icon-chip-blue">{h3}</span><h3 style="font-family:var(--font-display);font-weight:800;font-size:20px;margin:0;">Job design for the hybrid workforce</h3><p style="margin:0;color:var(--text-body);">Facilitated HR leadership sessions and readiness briefings on which roles change, which entry-level work to protect, and how to measure decision quality. Start the conversation.</p></a>
       </div>
     </div>
   </section>
@@ -922,7 +922,7 @@ def readiness_body():
           <span style="color:var(--tw-yellow);">{icon}</span>
           <span style="font-family:var(--font-mono);font-weight:700;color:rgba(255,255,255,.5);font-size:13px;letter-spacing:.14em;">{step}</span>
         </div>
-        <div style="font-family:var(--font-display);font-weight:900;font-size:32px;color:#fff;margin:0 0 12px;text-transform:uppercase;">{n}<span style="color:var(--tw-yellow);">.</span></div>
+        <div style="font-family:var(--font-display);font-weight:900;font-size:32px;color:#fff;margin:0 0 12px;">{n}<span style="color:var(--tw-yellow);">.</span></div>
         <p style="color:rgba(255,255,255,.82);margin:0;line-height:1.55;">{d}</p>
       </div>""".format(icon=svg(ic, 22), step=step, n=n, d=d)
         for ic, step, n, d in method
@@ -941,7 +941,7 @@ def readiness_body():
           <span class="icon-chip-wash-sm">{icon}</span>
           <span class="tw-tag tw-tag--neutral tw-tag--soft">{tag}</span>
         </div>
-        <h3 style="font-family:var(--font-display);font-weight:800;font-size:21px;margin:2px 0 0;text-transform:uppercase;letter-spacing:-.01em;">{t}</h3>
+        <h3 style="font-family:var(--font-display);font-weight:800;font-size:21px;margin:2px 0 0;letter-spacing:-.01em;">{t}</h3>
         <p style="margin:0;color:var(--text-body);line-height:1.55;font-size:15px;flex:1;">{d}</p>
         <div style="border-top:1.5px solid var(--border);padding-top:12px;margin-top:2px;">
           <div style="font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);margin-bottom:5px;">Outcome</div>
@@ -1031,7 +1031,7 @@ def approach_body():
     principle_cards = "".join(
         """<div style="border:1.5px solid var(--border);border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:12px;">
         <span class="icon-chip-wash-sm">{icon}</span>
-        <h3 style="font-family:var(--font-display);font-weight:800;font-size:19px;margin:0;text-transform:uppercase;letter-spacing:-.01em;">{t}</h3>
+        <h3 style="font-family:var(--font-display);font-weight:800;font-size:19px;margin:0;letter-spacing:-.01em;">{t}</h3>
         <p style="margin:0;color:var(--text-body);line-height:1.55;font-size:15px;">{d}</p>
       </div>""".format(icon=svg(ic, 24), t=t, d=d)
         for ic, t, d in principles
@@ -1044,7 +1044,7 @@ def approach_body():
     ]
     pov_cols = "".join(
         """<div style="border-top:2px solid var(--tw-yellow);padding-top:16px;">
-        <div style="font-family:var(--font-display);font-weight:800;text-transform:uppercase;font-size:18px;color:#fff;letter-spacing:-.01em;margin-bottom:6px;">{t}</div>
+        <div style="font-family:var(--font-display);font-weight:800;font-size:18px;color:#fff;letter-spacing:-.01em;margin-bottom:6px;">{t}</div>
         <p style="margin:0;color:rgba(255,255,255,.72);font-size:14px;line-height:1.55;">{d}</p>
       </div>""".format(t=t, d=d)
         for t, d in pov
@@ -1059,7 +1059,7 @@ def approach_body():
     ladder_cards = "".join(
         """<div style="border:1.5px solid var(--border);border-radius:12px;padding:24px;">
         <div style="font-family:var(--font-mono);font-weight:700;font-size:13px;color:var(--tw-red);letter-spacing:.1em;">{n}</div>
-        <div style="font-family:var(--font-display);font-weight:800;font-size:22px;text-transform:uppercase;margin:8px 0 6px;letter-spacing:-.01em;">{t}</div>
+        <div style="font-family:var(--font-display);font-weight:800;font-size:22px;margin:8px 0 6px;letter-spacing:-.01em;">{t}</div>
         <p style="margin:0;color:var(--text-body);font-size:14px;line-height:1.5;">{d}</p>
       </div>""".format(n=n, t=t, d=d)
         for n, t, d in ladder
@@ -1083,12 +1083,12 @@ def approach_body():
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:stretch;">
         <div style="background:rgba(255,255,255,.05);border:1.5px solid rgba(255,44,12,.4);border-radius:14px;padding:30px;">
           <div style="font-family:var(--font-mono);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--tw-red);margin-bottom:14px;">The pressure</div>
-          <div style="font-family:var(--font-display);font-weight:800;font-size:26px;text-transform:uppercase;letter-spacing:-.01em;color:#fff;margin-bottom:12px;">Complexity keeps rising</div>
+          <div style="font-family:var(--font-display);font-weight:800;font-size:26px;letter-spacing:-.01em;color:#fff;margin-bottom:12px;">Complexity keeps rising</div>
           <p style="margin:0;color:rgba(255,255,255,.72);line-height:1.6;">New tools, new risks, new expectations &mdash; technology adds complexity faster than most organizations can absorb it.</p>
         </div>
         <div style="background:var(--tw-yellow);border-radius:14px;padding:30px;box-shadow:8px 8px 0 var(--tw-blue);">
           <div style="font-family:var(--font-mono);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(10,10,10,.6);margin-bottom:14px;">Our answer</div>
-          <div style="font-family:var(--font-display);font-weight:900;font-size:26px;text-transform:uppercase;letter-spacing:-.01em;color:var(--tw-black);margin-bottom:12px;">Capability rises faster</div>
+          <div style="font-family:var(--font-display);font-weight:900;font-size:26px;letter-spacing:-.01em;color:var(--tw-black);margin-bottom:12px;">Capability rises faster</div>
           <p style="margin:0;color:rgba(10,10,10,.8);line-height:1.6;font-weight:500;">We grow the human capacity to meet it &mdash; skills, judgment, and confidence &mdash; so your people stay ahead of the curve, not behind it.</p>
         </div>
       </div>

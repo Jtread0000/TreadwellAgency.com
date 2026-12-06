@@ -39,10 +39,10 @@
   --tw-neutral-900:   #131318;
 
   /* brand gradients: one per color, 45deg (brand repo tokens.css, Dec 5 2026) */
-  --tw-grad-yellow:   linear-gradient(45deg, #EFE605 0%, #F4C500 100%);
-  --tw-grad-blue:     linear-gradient(45deg, #3A2FE6 0%, #271DCC 55%, #1E17A6 100%);
-  --tw-grad-red:      linear-gradient(45deg, #FF220C 0%, #B80F00 100%);
-  --tw-grad-charcoal: linear-gradient(45deg, #23232B 0%, #0A0A0A 100%);
+  --tw-grad-yellow:   linear-gradient(135deg, #EFE605 0%, #E6DC06 40%, #BAB407 80%, #9D9705 100%);
+  --tw-grad-blue:     linear-gradient(135deg, #4A40F0 0%, #271DCC 50%, #150F7A 100%);
+  --tw-grad-red:      linear-gradient(135deg, #FF3A24 0%, #FF220C 45%, #9E0C00 100%);
+  --tw-grad-charcoal: linear-gradient(135deg, #2C2C31 0%, #171717 60%, #0A0A0A 100%);
 
   --brand:            var(--tw-blue);
   --accent:           var(--tw-red);
@@ -299,12 +299,12 @@ section, .band { position: relative; }
    Shared section / content primitives
    ============================================================ */
 .hero-h1 {
-  font-family: var(--font-display); font-weight: 1000; font-variation-settings: 'opsz' 14; text-transform: uppercase;
+  font-family: var(--font-display); font-weight: 1000; font-variation-settings: 'opsz' 14;
   letter-spacing: -.02em; margin: 18px 0 0;
 }
 .lead { font-size: var(--fs-lg); line-height: 1.55; }
 .h2-display {
-  font-family: var(--font-display); font-weight: 1000; font-variation-settings: 'opsz' 14; text-transform: uppercase;
+  font-family: var(--font-display); font-weight: 1000; font-variation-settings: 'opsz' 14;
   letter-spacing: -.02em;
 }
 .chip {
